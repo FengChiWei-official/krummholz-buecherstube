@@ -61,6 +61,7 @@ notes_extra_skip_dirs = ["zzz_output", "template"]
 root_allowed = ["README.md", "AGENTS.md"]
 
 [trunk]
+# 兜底表（不是主树入口，D43）：rawindex --sync 只维护它的 child Raw Index 列表。
 root_stem = "Raw Index of Everything"
 # "tree": a Node belongs to exactly one Raw Index (multi-parent = violation).
 # "dag":  registration is an edge — a Node needs >=1 edge, may have several;

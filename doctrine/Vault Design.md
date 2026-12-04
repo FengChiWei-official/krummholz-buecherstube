@@ -1,6 +1,6 @@
 # Vault Design
 
-> 版本：v9（2026-11-23）。本轮裁决 D30–D42 见本文件 §决策台账。
+> 版本：v10（2026-12-04）。本轮裁决 D30–D43 见本文件 §决策台账。
 > 同步组：改本文件语义按 [[Vault Extension]] §同步面 T9（新 D 号 + 重新生成记忆底座卡）；本文件是 T2 / T4 / T6 / T7 / T8 / T11 的连带文件。
 
 ## Definition
@@ -36,6 +36,7 @@ Node       点     默认体裁（<A–Z>_fold）
 - **登记 ≠ 分类**：Raw Index 说「它在这」，不说「它是什么」。归属是登记不是判决，可改可争议；跨领域卡的**第二归属由 Index 承载**。
 - **登记是边，不是父**（v6）：主干是 DAG 不是树。每个 Node **至少一条**登记边；同一 `(Raw Index, Node)` 对不得重复；一个 Node **可以**被多个 Raw Index 登记（多重登记合法）——唯一性在边，不在父。Node 的完整性判据是「有登记边」，不是「只有一个父」（I1a / I1b）。
 - **环不变量**：`Raw Index → Raw Index` 子图必须无环（I1c）。主干允许一个 Raw Index 指向另一个（粗主干挂细主干），但不允许互相指回去。
+- **主干不进语义**（D43）：`Raw Index` 只回答「它在哪张表上被登记过」，不构成语义层级；语义树只连 `Index` 与 `Node`，`library/Index/` 下不链任何 `Raw Index*`。`Raw Index of Everything` 不是根，是兜底表——收未归类的 Node 与子主干，child Raw Index 列表由 `rawindex --sync` 机械维护。主树入口 = `zzz_output/Root.md` → `Raw Index of Root` → topic indexes。
 - **登记边规则**（D22）：Raw Index → Node 的登记边是结构动作，AI 可直接追加；`Node ↔ Node` 与 `Index → Node` 改变笔记意义，须 owner 批准。
 - **出链 = 已拆**（D21）：材料被拆过的标记 = 它有指向所拆 Node 的出链；零出链材料 = 未拆。零新增状态字段。
 - **内容边界**（D41）：默认不新增正文；**一次性计划审核**之下可补全未讲清处、按本意重组语言、重构整篇。仍然不许（计划未逐条列出的）：数学的符号/常量/方向/量词/前提、笔记名、`aliases:`/`source:` 的值、链接的目标与方向、文件级动作。范围与报告义务见 [[Vault Workflow]] §AI 边界。
@@ -109,6 +110,7 @@ Node = 纯 markdown。**工具不依赖模板；模板是可选脚手架**（`te
 | D40 | 内容边界 | **禁新增、允就地修订** | AI 可就地修订既有正文的语言与排版（语法/拼写/标点/大小写/LaTeX 排版/版面/句内表达/小节内顺序）；范围=笔记区（`library/`、root 队列、`archives/work/`、`a_sticker/`）。不得增删知识内容；不得动数学与主张（数学修正进 `a_sticker/or/` 提案）；不得动笔记名/`aliases:`/`source:`/链接。每次修订逐条报 before→after，不提交；批量扫荡须 owner 要求。`aliases:` 增改升为 owner 批准项（Agent Contract §4）。新增正文仍只进 `a_sticker/or/`。落地：Workflow §AI 边界 新子节 + Agent Contract §3/§4/§5 + AGENTS 硬规则 7 + P9 + 新同步行 T13。 |
 | D41 | 内容边界（升级） | **计划审核下可补全、可重组、可重构** | AI 在 owner 批准的一份计划之下可补全未讲清处（省略的推导步骤、中间理由、电报体、指代、空 `## Definition`）、按本意重组语言（重写句子、调段落顺序、统一术语与 why 格式）、重构整篇（重排小节、改标题层级、拆合小节、行内式提为显示式）。闸门 = 一次性计划审核（批准计划 = 批准它逐条列出的每一项）。仍然不许（除非计划逐条列出）：数学符号/常量/方向/量词/前提、笔记名、`aliases:`/`source:` 值、链接目标与方向、新增或删除链接、文件级动作（新建/删除/改名/搬家）。无获批计划时旧边界生效：新散文只进 `a_sticker/or/`。落地：Workflow §AI 边界 子节重写 + Agent Contract §3/§4/§5 + AGENTS 硬规则 7 + P9 + Vault Design §三层分工/§关键 doctrine + SKILL + 记忆底座卡；同步行仍用 T13（co-owner 集合不变）。 |
 | D42 | 资产边界 | **二进制不进库，图/文件走公开 R2** | 图片、PDF/EPUB 上传到公开桶，笔记只存 URL；上传器 `.agent/skills/vault-images/r2put.py`（内容寻址 key、按 hash 去重、`presign` 让无凭据客户端直传）；桶公开可读，凭据在仓库外 `~/.config/krummholz/r2.env`（mode 600）。落地：AGENTS 硬规则 11 + Agent Contract §3/§5 + Workflow §AI 边界 + vault-ops 资产流程 + 记忆底座卡 + 新同步行 T14（仓库级 skill 登记）+ T10 探针纳入 skill 脚本的环境变量。 |
+| D43 | 主干与语义的分界 | **主干不进语义；`Raw Index of Everything` 不再是根** | 语义树只连 `Index` 与 `Node`：删 `library/Index/` 下 10 处 `[[Raw Index*]]`（7 篇：Knowledge ×2、Computer Network、Data Structure ×2、Limit Properties Toolkits ×2、Limit Strategy、Math、Traditional CS）。主树入口 = `Root.md` → `Raw Index of Root` → topic indexes。Everything 降为兜底表；`tools/vault.toml [trunk] root_stem` **不动**，`rawindex --sync` 语义**不动**。落地：README §两棵树、Workflow §产出、Design §两棵树、本台账、记忆底座卡、上述 7 篇。 |
 
 ## Related
 

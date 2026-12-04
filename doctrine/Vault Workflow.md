@@ -1,6 +1,6 @@
 # Vault Workflow
 
-> 版本：v9（2026-11-23）。
+> 版本：v10（2026-12-04）。
 > 同步组：改本文件语义按 [[Vault Extension]] §同步面 T9（新 D 号 + 重新生成记忆底座卡）；§AI 边界 的改动另按 T13。
 
 ## Definition
@@ -55,7 +55,7 @@
 
 产出是**人的专属**：手动在 `zzz_output/` 创建的文件即产出。零判据字段、零内容检查。AI 的角色上限：每周问箱后提名候选 Links 卡、验证链接。新写作永远是你；AI 在**获批计划**下可就地修订、补全与重构（见 §AI 边界，D41）。
 
-`zzz_output/Root.md` 是主树入口：tree entry `Root.md` → `Raw Index of Root` → topic indexes。
+`zzz_output/Root.md` 是主树入口：tree entry `Root.md` → `Raw Index of Root` → topic indexes。主干（`Raw Index*`）只做登记，不在语义路径上；语义树只连 `Index` 与 `Node`（D43）。
 
 ## AI 边界
 

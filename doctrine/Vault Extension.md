@@ -1,6 +1,6 @@
 # Vault Extension
 
-> 版本：v9（2026-11-23）。
+> 版本：v10（2026-12-04）。
 > 同步组：本文件是同步面本身；新增 doctrine 文件按 T11。
 
 ## Definition

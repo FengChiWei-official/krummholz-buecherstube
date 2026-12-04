@@ -16,7 +16,7 @@ Modified Zettelkasten，按**状态**组织，不按主题树。两棵树 + 原�
 
 ## 两棵树
 
-- **主干 `library/Raw/`** — `Raw Index*`。完整、**≥1 条登记边**、登记（"你在这儿"）。防 node 失散。登记是边不是父：一个 Node 可被多个 Raw Index 登记，唯一性在边（DAG）；`Raw Index → Raw Index` 不许成环。粗粒度：一个粗 Raw Index 含几个簇，AI 归组维持。根 = `Raw Index of Everything`。
+- **主干 `library/Raw/`** — `Raw Index*`。完整、**≥1 条登记边**、登记（"你在这儿"）。防 node 失散。登记是边不是父：一个 Node 可被多个 Raw Index 登记，唯一性在边（DAG）；`Raw Index → Raw Index` 不许成环。粗粒度：一个粗 Raw Index 含几个簇，AI 归组维持。**不进语义**（D43）：主干只回答「它在哪张表上被登记过」，不构成层级、不挂语义入口；语义树只连 `Index` 与 `Node`，`library/Index/` 不链 `Raw Index*`。`Raw Index of Everything` 是兜底表，不是根。
 - **语义树 `library/Index/`** — `Index of*`。涌现的（聚簇输出，不是脚手架）、多重归属、区域。跨领域卡的第二归属由它承载。
 
 边语义：**登记边（Raw → Node）是结构动作，AI 可直接追加；Node↔Node 与 Index→Node 改变意义，须你批准。**

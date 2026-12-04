@@ -1,5 +1,6 @@
 ## Definition
 
+兜底表，不是根：只收**还不知道该归到哪**的 Node 与子主干（不确定 → 先落这里）。已经能认出科目的，往 `[[Raw Index of Root]]` 的 topic index 表挂，不在这里列第二遍。本表不承担语义入口；child Raw Index 列表由 `python3 tools/vault.py rawindex --sync --apply` 机械维护。
 
 ## Core Concepts
 
@@ -43,8 +44,7 @@
 
 ## Topic Areas
 
-- [[Index of Computer Organization]]
-- [[Index of Computer Network]]
+主题索引不在这张表里——见 [[Raw Index of Root]]（计组 / 计网 / 数据结构三科）。
 
 ## Key Methods
 

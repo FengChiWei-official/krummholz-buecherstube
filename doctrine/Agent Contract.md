@@ -1,6 +1,6 @@
 # Agent Contract
 
-> 版本：v9（2026-11-23）。
+> 版本：v10（2026-12-04）。
 > 同步组：本文件是 [[Vault Extension]] §同步面 T2（判据清单）/ T3（硬门）/ T5（命令与退出码）/ T13（内容边界）的连带文件；语义变化按 T9。
 
 Self-contained handover contract for an AI (or a new human) with **zero history**.

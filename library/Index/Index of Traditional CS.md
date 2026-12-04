@@ -2,8 +2,6 @@
 
 ## Core Concepts
 
-[[Raw Index of Computer Network]]
-
 ## Key Methods
 
 ## Applications

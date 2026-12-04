@@ -4,7 +4,7 @@ aliases:
 
 ## Definition
 
-主树入口（`zzz_output/Root.md`）之下的登记层：把 topic indexes 挂成一张表，主干根 `[[Raw Index of Everything]]` 仍管全部 Node。
+主树入口（`zzz_output/Root.md`）之下的 topic index 表。它只做导航：主干（`Raw Index*`）只做登记，不进语义路径；语义树只连 `Index` 与 `Node`（D43）。
 
 ## Core Concepts
 
@@ -12,6 +12,12 @@ aliases:
 - [[Index of Todos]]
 - [[Index of Hobbies]]
 - [[Index of Key Words]]
+
+科目主题索引（能认出科目的挂这里，不要挂 `Raw Index of Everything`）：
+
+- [[Index of Computer Organization]]
+- [[Index of Computer Network]]
+- [[Index of Data Structure]]
 
 ## Key Methods
 

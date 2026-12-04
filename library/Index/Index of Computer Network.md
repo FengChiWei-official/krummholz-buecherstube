@@ -39,7 +39,6 @@
 
 ## Related
 
-- [[Raw Index of Computer Network]] — 登记主干（trunk），本 Index 是它的语义树。
 - [[Structure of Computer Network]] — 分层与封装总卡。
 - [[Index of Computer Organization]] — 跨区对照的计组侧。
 - [[408 Links 转化 Todo]] — 待成卡成员与挂点裁决记录。

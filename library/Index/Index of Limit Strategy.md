@@ -115,7 +115,6 @@ Both can be seen as: extract the dominant part with Taylor first, then prove equ
 ---
 ## **Related**
 
-[[Raw Index of Limit Solving Toolkits]]
 [[Index of Limit Properties Toolkits]]
 [[Links of Solving Limit of Function]]
 [[Index of Math Expressions Pattern]]
