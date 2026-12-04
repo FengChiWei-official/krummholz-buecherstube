@@ -62,7 +62,7 @@ A pointer table of means. The body — solving taste, route order, and the techn
 
 
 <!-- L0 2026-10-26: 钩子建卡登记 (D22) -->
-[[Calculus: The Substitution Rule]]
+[[Calculus - The Substitution Rule]]
 [[History How do we design Limit]]
 [[Odd Function Property]]
 [[Reciprocal Transformation]]

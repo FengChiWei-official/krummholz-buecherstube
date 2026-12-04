@@ -1,5 +1,4 @@
 ## Definition
-[[Raw Index of Everything]]
 ## Core Concepts
 
 [[Index of Programming Language]] 
@@ -20,11 +19,13 @@
 [[Index of Relationship]]
 [[Index of Life]]
 
+---
+
+[[政治 体系入口]]
+
 ## Key Methods
 
 ## Applications
 
 ---
 ## **Related**
-
-[[Raw Index of Everything]]

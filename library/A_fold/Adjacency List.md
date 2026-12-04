@@ -24,6 +24,11 @@
 
 建表 $O(n+e)$；DFS/BFS 整个图 $O(n+e)$。
 
+## 入度与重复存
+
+- 只挂出边：求一个点的入度要扫全部边表 $O(n+e)$，或另建逆邻接表。
+- 无向图每条边存两次；有向原生结构（十字链表）用于无向图同样重复存。
+
 ## 相关
 
 [[Adjacency Matrix]] · [[Depth First Search]] · [[Breadth-First Search]]

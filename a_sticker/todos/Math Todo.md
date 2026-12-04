@@ -67,7 +67,7 @@
 - [ ] [[Oscillatory Non-differentiable Point]] — 补定义:函数性质与判定
 - [ ] [[Sigmoid Function]] — 补定义:函数性质与判定
 - [ ] [[Rational Substitution]] — 补定义:代换法适用场景
-- [ ] [[Calculus: The Substitution Rule]] — 补定义:极限求解手段
+- [ ] [[Calculus - The Substitution Rule]] — 补定义:极限求解手段
 - [ ] [[History How do we design Limit]] — 补定义:极限求解手段
 - [ ] [[Odd Function Property]] — 补定义:极限求解手段
 - [ ] [[Reciprocal Transformation]] — 补定义:极限求解手段

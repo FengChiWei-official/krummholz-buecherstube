@@ -78,3 +78,30 @@
 
 <!-- L0 2026-11-28: 归队登记 (D22) — 排序与优先队列枢纽（原为空壳，已并入比较/分配两族） -->
 [[Sorting and Priority Queue]]
+
+<!-- L0 2026-12-02: 钩子建卡登记 (D22) — 图存储与强连通分量（见 or/图-零散概念与结论-原材料） -->
+[[Cross Linked List]]
+[[Adjacency Multilist]]
+[[Strongly Connected Components]]
+
+<!-- L0 2026-12-04: 体系整合 (D22) — 补齐考纲八章里已建卡却未进主干的成员：栈/队列/堆、完全二叉树、赫夫曼、串匹配、图应用、折半、遍历、复杂度 -->
+[[Stack]]
+[[Queue]]
+[[Heap]]
+[[Binary Search]]
+[[Complete Binary Tree]]
+[[Complete Binary Tree Height Constraint]]
+[[Complete Binary Tree's Leaves Count]]
+[[Huffman Coding and Merging]]
+[[String Matching Problem]]
+[[Minimum Spanning Tree]]
+[[Shortest Path]]
+[[Topological Sort]]
+[[Directed Acyclic Graph]]
+[[Relation between Tree's Nodes and Edges]]
+[[Bubble Sort Property Adjacent Swaps]]
+[[Preorder Traversal]]
+[[Inorder Traversal]]
+[[Postorder Traversal]]
+[[Level Order Traversal]]
+[[Complexity]]

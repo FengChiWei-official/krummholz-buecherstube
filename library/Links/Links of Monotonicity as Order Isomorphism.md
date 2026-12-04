@@ -54,4 +54,4 @@ Monotonicity is the fundamental requirement for the Change of Variables Formula 
 - [[Links of Monotonicity in Transformations]] — the rule side: the direction of each unary rewrite.
 - [[Bijective Functions]]
 - [[Homeomorphisms in Topology]]
-- [[Calculus: The Substitution Rule]]
+- [[Calculus - The Substitution Rule]]

@@ -4,7 +4,7 @@ All uncertainty shall fall with [[Raw Index of Everything]].
 
 ## List 
 
-[[Raw Index of Everything]]
+[[Raw Index of Everything]] // fallback
 
 --- 
 

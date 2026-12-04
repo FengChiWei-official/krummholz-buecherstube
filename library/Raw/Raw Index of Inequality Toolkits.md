@@ -37,6 +37,11 @@
 <!-- L0 2026-10-26: 归队登记 (D22) -->
 [[Proof of Reversed Trigonometric Inequality]]
 
+<!-- L0 2026-11-29: 归队登记 (D22) -->
+[[Absolute Function Plus AM-GM]]
+[[Links of Absolute Function Toolkits]]
+[[Cauchy-Schwarz Inequality]]
+
 ---
 ## **Related**
 
