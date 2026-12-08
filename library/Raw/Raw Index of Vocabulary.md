@@ -11,7 +11,7 @@ aliases:
 ### UNGEE 真题词表
 
 [[UNGEE 2007]]
-[[UNGEE 2021-2023]]
+[[library/U_fold/UNGEE 2021-2023]]
 [[UNGEE 2024-2026]]
 
 ### 卷面用语与专名
