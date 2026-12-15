@@ -1,5 +1,6 @@
 ---
-aliases: [引导扇区, VBR, Volume Boot Record]
+aliases:
+  - 引导扇区
 ---
 
 ## Definition

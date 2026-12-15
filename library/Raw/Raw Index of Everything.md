@@ -11,6 +11,7 @@
 - [[Raw Index Structural Transformation Toolkit]] (8)
 - [[Raw Index Variation Substitution Toolkit]] (3)
 - [[Raw Index for Integral Toolkits]] (22)
+- [[Raw Index of 408]] (5)
 - [[Raw Index of Abstract Algebra]] (29)
 - [[Raw Index of Algorithm]] (86)
 - [[Raw Index of Coding]] (7)
@@ -46,7 +47,7 @@
 
 ## Topic Areas
 
-主题索引不在这张表里——见 [[Raw Index of Root]]（计组 / 计网 / 数据结构三科）。
+主题索引不在这张表里——见 [[Raw Index of Root]]（408 / 计组 / 计网 / 数据结构 / 操作系统）。
 
 ## Key Methods
 

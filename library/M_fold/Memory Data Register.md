@@ -1,7 +1,6 @@
 ---
 aliases:
   - MDR
-  - MBR
 ---
 
 ## Definition

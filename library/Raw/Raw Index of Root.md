@@ -15,9 +15,11 @@ aliases:
 
 科目主题索引（能认出科目的挂这里，不要挂 `Raw Index of Everything`）：
 
+- [[Index of 408]] — 408 应试入口（四科 + 43 篇应试稿）
 - [[Index of Computer Organization]]
 - [[Index of Computer Network]]
 - [[Index of Data Structure]]
+- [[Index of Operating System]]
 
 ## Key Methods
 
