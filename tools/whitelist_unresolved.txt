@@ -11,3 +11,19 @@ pivotal quantity
 standard deviation
 standard error
 statistic
+
+# 2026-12-15 引导链 / 中断 Links 卡的建卡钩子
+# 种稿: library/Links/Links of OS installing and Booting.md, library/Links/Links of Interupt.md
+Bootloader
+Create Partition
+Firmware on Motherboard
+High-level formatting
+Interupt
+MBR
+OS Installer
+PBR
+Partition of Disk
+Physical Formatting
+VBR
+call
+ret

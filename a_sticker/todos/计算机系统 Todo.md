@@ -37,5 +37,7 @@
 - [ ] [[Shared Object File]] — 补定义:ELF 三型之一,动态共享
 - [x] [[Index of Computer Organization]] — 填时间轴与地图
 - [ ] [[System Call]] — 补内容：空笔记，先写定义
+- [ ] [[Links of OS installing and Booting]] — 补建固件/MBR/PBR/bootloader 卡片
+- [ ] [[Links of Interupt]] — 补建中断、call/ret 卡片
 - [ ] [[segmentation]] — 补内容：空笔记，先写定义
 - [ ] [[segmentation-with-paging]] — 补内容：空笔记，先写定义

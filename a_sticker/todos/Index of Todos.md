@@ -1,6 +1,15 @@
 ## Definition
 
-## Core Concepts
+### Projects
+
+- [ ] [[Project todo]]
+- [ ] [[毕业设计]]
+- [ ] [[英语todo]]
+- [ ] [[考研 Todo]]
+
+
+
+### Core Concepts
 
 
 
@@ -9,7 +18,6 @@
 - [ ] [[Math Todo]]
 - [ ] [[Hobby todo]]
 - [ ] [[Life todo]]
-- [ ] [[考研 Todo]]
 - [ ] [[x86 Assembly Todo]]
 - [ ] [[Haskell Todo]]
 - [ ] [[Animation Todo]]
