@@ -11,7 +11,7 @@ In a **non-empty** list, every element has at most one** direct predecessor** an
 ---
 ## **Related**
 
-Sequential version: [[Sequential List]]
+Sequential version: [[library/S_fold/Sequential List]]
 Linked version: [[Linked List]]
 
 ### Views 

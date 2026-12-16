@@ -15,7 +15,7 @@
 ### 二 线性表 —— 随机访问 × 插入删除
 
 - [[Linear List]]
-- 顺序：[[Sequential List]] · [[Storage of Sparse and Special Matrices]]
+- 顺序：[[library/S_fold/Sequential List]] · [[Storage of Sparse and Special Matrices]]
 - 链式：[[Linked List]] · [[Doubly Linked List]] · [[Circular Linked List]] · [[Dummy Head Node]] · [[Rear Pointer for a Linked List]] · [[Features of Linked List]]
 - 增删：[[Inserting Nodes into a Linked List]] · [[Deleting Nodes from a Linked List]] · [[Inserting at the Tail of a Linked List]] · [[Delete the Tail Node of a Linked List]]
 - 取舍：[[Sequential List vs. Linked List]]

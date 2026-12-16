@@ -10,7 +10,6 @@
 - [ ] [[Contiguous]] — 补定义:软件工程与编程概念
 - [ ] [[Correctness]] — 补定义:软件工程与编程概念
 - [ ] [[Efficiency & Low Storage]] — 补定义:软件工程与编程概念
-- [ ] [[Equal Bounds]] — 补定义:软件工程与编程概念
 - [ ] [[Floating-point precision issues]] — 补定义:软件工程与编程概念
 - [ ] [[Integer scaling]] — 补定义:软件工程与编程概念
 - [ ] [[Model]] — 补定义:软件工程与编程概念

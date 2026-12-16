@@ -1,3 +1,7 @@
+## Frame
+
+半开 `[initial_state, final_state)`；上界必须是 const/位置常量，不能是随迭代变化的 `state`。
+
 ## State shifting
 if you have a state i, and you want to traversal all available state, use this pattern.
 ```
@@ -18,3 +22,5 @@ And **ENSURE** end_point be **static**, to satisfy [[Loop Invariant Principle]].
 
 ---
 ## **Related**：
+
+[[Two Points]] · [[Loop Invariant Principle]]

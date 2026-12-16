@@ -9,7 +9,6 @@
 [[Contiguous]]
 [[Correctness]]
 [[Efficiency & Low Storage]]
-[[Equal Bounds]]
 [[Floating-point precision issues]]
 [[Integer scaling]]
 [[Model]]

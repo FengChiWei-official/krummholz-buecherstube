@@ -18,4 +18,5 @@ A [[Linear List]] whose order lives in pointers instead of contiguous memory: ea
 ---
 ## **Related**
 
-[[Linear List]] · [[Sequential List vs. Linked List]]
+[[Linear List]] · [[Sequential List vs. Linked List]] 
+[[Links of the Implement of List]]

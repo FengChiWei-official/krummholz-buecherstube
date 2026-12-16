@@ -39,7 +39,7 @@
 [[Binary Tree]]
 
 <!-- L0 2026-10-26: 归队登记 (D22) -->
-[[Sequential List]]
+[[library/S_fold/Sequential List]]
 
 <!-- L0 2026-11-06: 归队登记 (D22, 75% via Linear/Sequential/Linked List) -->
 [[Storage of Sparse and Special Matrices]]
@@ -105,3 +105,8 @@
 [[Postorder Traversal]]
 [[Level Order Traversal]]
 [[Complexity]]
+
+<!-- L0 2026-12-16: 双指针重构连带 — 线性表模板入主干 (D22) -->
+[[Template of Sequential List]]
+[[Template of Linked List]]
+[[Template of Linked List Reverse]]

@@ -110,3 +110,25 @@
 [[Delete a Node in O(1)]]
 [[Queue by Two Stacks]]
 [[Root Proxy]]
+
+<!-- L0 2026-12-16: 双指针/区间簇登记 (D22) — 三步法心法与四类变体 -->
+[[Left and Right Pointers]]
+[[Fast and Slow Pointers]]
+[[Template of Reverse]]
+[[Template of Sliding Window]]
+[[Template of Fixed Window]]
+[[Loop Invariant Principle]]
+[[Looper Boundary Conditions]]
+[[Looper Design Normal Form]]
+[[Binary Search for Boundaries]]
+[[Lower Bound]]
+[[Upper Bound]]
+[[Equal Bounds]]
+
+<!-- L0 2026-12-16: 图遍历簇登记 (D22) — visited 状态机 / 找路径 / 判环 -->
+[[Template of Visited States]]
+[[Template of Path Finding]]
+[[Template of Cycle Detection]]
+
+<!-- L0 2026-12-16: 树 DFS 骨架（不动点 / 熔断 / 幺元）归位登记 (D22) -->
+[[Basic Template of DFS]]

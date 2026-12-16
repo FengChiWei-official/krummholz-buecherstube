@@ -10,4 +10,4 @@
 ---
 ## **Related**
 
-[[Sequential List]] v.s. [[Linked List]]
+[[library/S_fold/Sequential List]] v.s. [[Linked List]]

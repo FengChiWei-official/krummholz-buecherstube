@@ -9,7 +9,7 @@ This note gives implementation principles for DFS. There are two common DFS mode
 ---
 ## Template
 
-[[DFS Template]]
+[[Graph DFS Template]]
 
 
 ---

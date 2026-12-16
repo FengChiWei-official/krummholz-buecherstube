@@ -18,9 +18,9 @@
 | `library/L_fold/Lower Bound.md:8-11` | `int r = nums.size(); while (l < r) { int m = l + (r-l)/2;` | 半开 + **距离式中点**（正确样板） |
 | `library/U_fold/Upper Bound.md:11-24` | `while(l<r)` … `int m = l + (r-l)/2; // Attention! Out of Limit` … `if (nums[m] <= target) l = m+1; else r = m;` … `return l;` | 半开 `r` 不含；注释点出 `(l+r)/2` 的溢出 |
 | `archives/material/algorithms/704. Binary Search.md:24-32` | `For Open Interal($[l, r]$)` … `so you use `while (left <= right)``；`For half-open Interal($[l,r]$)` … `so you use `while (left <= right)`` | **病灶**：两种 frame 用了同一句伪码，且记号写成同一个 `[l,r]` |
-| `library/F_fold/Four Boundaries Traversal Matrix.md:9-17` | `int right = cols-1; int bottom = rows -1;` / `while (left<=right&&top<=bottom)` | 闭 frame（矩阵四条边要包含端点） |
-| `library/T_fold/Template of Sliding Window.md:46-49` | `// window size is **r - l + 1**` / `ans = max(ans, r - l + 1);` | 闭 frame 的**派生量**：长度 = `r-l+1` |
-| `library/T_fold/Template of Fixed Window.md:21,29` | `// 這裡 left 隱式為 r - p.size() + 1` / `ans.push_back(r - p.size() + 1);` | 「由距离求位置」的实锤：`+1` = 闭 frame 偏移 |
+| `library/F_fold/Four Boundaries Traversal Matrix.md:8,16-19` | `int right = cols; int bottom = rows;` / `while (left < right && top < bottom)` | 二维半开 frame（2026-12-16 统一）：四条边靠 `right-1` / `bottom-1` 取端点 |
+| `library/T_fold/Template of Sliding Window.md:3,52` | 声明「半开 `[l..r)`；长度 `r - l`」/ `ans = max(ans, r - l);` | 半开 frame 的**派生量**：长度 = `r-l`（2026-12-16 统一后无 `+1`）；闭写法 `r-l+1` 的实锤见 `59. Spiral Matrix II:33` |
+| `library/T_fold/Template of Fixed Window.md:3,37` | 声明「半开 `[l..r)`；窗口左端就是 `l = r - p.size()`」/ `ans.push_back(l);` | 「由距离求位置」：半开下位置就是 `l`，`+1` 已消失 |
 | `library/T_fold/Template of BFS with Cycles.md:8-9` | `// visited uses 1-based index!!!` / `vector<int> visited(n+1, 0);` | **frame 显式声明**（正确样板）；`n+1` = 点数 |
 | `library/B_fold/BFS Templates.md:10` | `vector<int> vis(n+1, 0);` | 同 `n+1`，但**未声明** 1-based |
 | `library/D_fold/Dual Sequence DP.md:6-14` | "Index of DP is current **prefix length** of each Sequence." / `A[0:i]`、`A[0:i-1]` | DP 下标 = **距离型**；切片记号是半开 |
@@ -57,7 +57,7 @@
 
 | 题型族 | 库里的卡 / 题 | index 算子 | 类别 |
 |---|---|---|---|
-| 网格 BFS / DFS | [[Grid BFS and DFS]]（**空壳**）、[[DFS Template]]、[[Connectivity DFS]]、[[200. Number of Islands]]、[[牛客_小红走迷宫]]（空） | 邻居 = 位置 **+** 位移（`dirs` 四向）；边界 = 位置范围 `0<=x<rs`（不是长度）；`vis` 基准（`n+1`/1-based）要声明 | 仿射 + 线性 |
+| 网格 BFS / DFS | [[Grid BFS and DFS]]（**空壳**）、[[Graph DFS Template]]、[[Connectivity DFS]]、[[200. Number of Islands]]、[[牛客_小红走迷宫]]（空） | 邻居 = 位置 **+** 位移（`dirs` 四向）；边界 = 位置范围 `0<=x<rs`（不是长度）；`vis` 基准（`n+1`/1-based）要声明 | 仿射 + 线性 |
 | 矩阵旋转 / 翻转 | [[Matrix-based Simulation Problem]]、[[Four Boundaries Traversal Matrix]]、[[59. Spiral Matrix II]] | `(i,j) → (j, n-1-i)` 等 = **二面体群 $D_4$** 的作用；`n-1-i` 是仿射（`-1` 是 rank 痕迹） | 仿射 |
 | 螺旋 / Z 字形 / 蛇形 | 同上 + 498（无卡） | 四边界 `top/bottom/left/right` = **闭 frame**；`len = n - l - 1` 是位置↔距离换算 | 仿射 + 换算律 |
 | 维度压缩 / 重塑 | [[Matrix-based Simulation Problem]] §4、74 / 566（无卡） | `index = r*n + c` = **数制算子**（n 进制商余）→ 必须绑 frame | 数制 |
@@ -81,10 +81,10 @@
 1. `archives/material/algorithms/704. Binary Search.md:24-32` —— 两种 frame 给了同一句 `while (left <= right)`；记号 `Open Interval($[l,r]$)` 与 `half-open($[l,r]$)` 用了同一括号。
 2. `library/D_fold/Dynamic Programming Indexing.md:10,24-29` —— `a.size+1`（缺 `()`）、`for (int i = 1; j < dp_a; i++)`（循环变量写错）、`int current_a = a[j-1]`（应为 `i-1`）。
 3. `library/T_fold/Template of BFS with Cycles.md:31` —— `queue.push(start);`（`q` 写成了类型名）；且 `graph` 的索引基准未声明。
-4. `library/L_fold/Lower Bound.md:16` —— `if (v_m < cur)` 后无分支，模板主体截断。
+4. `library/L_fold/Lower Bound.md:16` —— ~~`if (v_m < cur)` 后无分支，模板主体截断~~ 已修（2026-12-16）：补全 `else r = m;` 分支。
 5. `library/P_fold/Prefix Sum.md`、`library/F_fold/Fenwick Tree.md`、`library/S_fold/Segment Tree.md`、`library/S_fold/Sparse Table.md` —— **空壳**：偏移数组与数制算子最该落规范的四张卡没有正文。
 6. `library/P_fold/Edgings in algo.md:11-13` —— 1/0-index 的问题挂着没有答案（本卡 §3 就是候选答案）。
-7. `library/F_fold/Four Boundaries Traversal Matrix.md` 与 `library/T_fold/Template of Sliding Window.md` 用闭 frame，`library/L_fold/Looper Boundary Conditions.md`/`Lower Bound`/`Upper Bound` 用半开 —— 两套并存**不是错**，但都没声明，属 N1 缺口。
+7. **frame 双轨已收（2026-12-16）**：全库统一半开 `[l..r)` —— `Left and Right Pointers`、`Template of Reverse`（原闭 `[l, r]`）、`Partition`、`Sliding Window Algorithm` 与两个滑窗模板、`Four Boundaries Traversal Matrix`（原二维闭）全部改写并声明；`Looper Boundary Conditions` / `Lower Bound` / `Upper Bound` / `Equal Bounds` 本来就是半开。仍存在的双轨只在 `archives/material/` 旧稿（704、59），材料不动。
 
 ## 5. 与既有 Normal Form 卡的接法
 
@@ -214,8 +214,8 @@ $$\text{基准化坐标}=(v\mid k)=\big(\varphi_k(p),\,k\big),\qquad \rho(v,k)=\
 
 | # | 出处（file:line） | 对代数的要求 |
 |---|---|---|
-| R1 | `Template of Fixed Window:21,29` `r - p.size() + 1` | Pos 与 Vec 分型；「距离 → 位置」有唯一换算 |
-| R2 | `Template of Sliding Window:48` `r - l + 1` | 区间 frame 可变（半开 / 闭），长度由 frame 推出 |
+| R1 | `Template of Fixed Window:3,37` 半开 `l = r - p.size()`；闭写法 `59. Spiral Matrix II:40` `len = n - l - 1` | Pos 与 Vec 分型；「距离 → 位置」有唯一换算 |
+| R2 | `Template of Sliding Window:3,52` 半开 `r - l`；闭对照 `59. Spiral Matrix II:33` `close-end so 1 based` | 区间 frame 可变（半开 / 闭），长度由 frame 推出 |
 | R3 | `Lower Bound:8-11`、`Upper Bound:11` `while(l<r)`、`m=l+(r-l)/2` | Pos+Vec→Pos（平移）与仿射组合（½,½）要闭合 |
 | R4 | `Dynamic Programming Indexing:14` `b[j-1]`、`121 Stock:62` `prices[i-1]` | 「长度型下标」与「位置型下标」之间有固定 ρ |
 | R5 | `Dual Sequence DP:6,14`「Index of DP is prefix length」+ `A[0:i]` | 状态量本身可以是长度（Vec），并允许切片 |
@@ -232,8 +232,8 @@ $$\text{基准化坐标}=(v\mid k)=\big(\varphi_k(p),\,k\big),\qquad \rho(v,k)=\
 **例 1｜二分：`r` 从不指向元素（半开 frame）**——`Lower Bound:8-11`
 `l,r` 是 Pos；`r-l` 是 len（Vec）；`m = l + ½(r-l)` 是仿射组合。直观点：**循环每轮把 `len` 减半，`len=0` 即停**——所谓「不变式」就是 `len = r - l` 这条等式每轮都成立。
 
-**例 2｜固定滑窗的 `+1` 从哪来**——`Template of Fixed Window:21,29`
-闭 frame `[l,r]` 的 `len = r-l+1` ⟹ `l = r-len+1`。直观点：那个 `+1` 是**闭 frame 的换算常数**；写成 `pos_from_len(r, len, closed)` 就没有坑，换半开写成 `[r+1-len, r+1)` 它自己会消失。
+**例 2｜固定滑窗的 `+1` 从哪来**——`Template of Fixed Window:3,37`（半开）、`59. Spiral Matrix II:40`（闭）
+闭 frame `[l,r]` 的 `len = r-l+1` ⟹ `l = r-len+1`；半开 `[l,r)` 的 `len = r-l` ⟹ `l = r-len`。直观点：那个 `+1` 是**闭 frame 的换算常数**，不是 bug；写成 `pos_from_len(r, len, closed)` 就没有坑。本库 2026-12-16 统一取半开，等于把该常数设为 0——模板里 `r - p.size() + 1` 已随之消失。
 
 **例 3｜DP 的两种下标**——`Dynamic Programming Indexing:14`、`121 Stock:62`
 `dp[i]` 的 `i` 是**长度**（Vec，带原点 0）；`a[i-1]` 是**位置**（Pos）；两者只靠 ρ 连接。直观点：忘掉 ρ，就写出 `300 LIS` 那种「1-based 公式压在 0-based 数组上」。

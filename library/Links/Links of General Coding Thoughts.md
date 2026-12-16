@@ -1,20 +1,19 @@
 ## Definition
-That broke [[Loop Invariant Principle]]. the end of the loop is running with the `state` `j`.
-here is your guideline [[Looper Design Normal Form]]
 
-## 4 boundaries
-[[Four Boundaries Traversal Matrix]]
+通用写法的多角度入口：循环不变量、边界/索引、桶与哈希。
 
+## 循环不变量
 
-[[Looper Boundary Conditions]]
+[[Loop Invariant Principle]] · [[Looper Boundary Conditions]] · [[Looper Design Normal Form]] · [[Two Points]]
 
-[[Order-Agnostic Equality]] 
+## 边界与索引
 
-[[Bucketing Chars]]
-[[Bucketing with Vector]]
-[[Bubble Sort Property Adjacent Swaps]]
+[[Four Boundaries Traversal Matrix]] · [[Order-Agnostic Equality]]
 
-[[Using Hashing to Verify Bucket Array Equality]]
+## 桶与哈希
 
----
-## **Related**
+[[Bucketing Chars]] · [[Bucketing with Vector]] · [[Using Hashing to Verify Bucket Array Equality]] · [[Bubble Sort Property Adjacent Swaps]]
+
+## 相关
+
+[[Links of Template]] · [[Index of Algorithm]]

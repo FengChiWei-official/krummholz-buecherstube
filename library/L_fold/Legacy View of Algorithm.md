@@ -12,7 +12,10 @@
 ### 2. Linear Structure
 
 1. [[Two Points Algorithm]]
-	1. [[Sliding Window Algorithm]]
+	1. [[Left and Right Pointers]]
+	2. [[Read-Write Two Pointers]]
+	3. [[Fast and Slow Pointers]]
+	4. [[Sliding Window Algorithm]]
 2. [[Stack]] and [[Queue]]
 3. [[Monotonic Stack]] and [[Monotonic Queue]]
 4. [[Interval Scheduling Problem]]

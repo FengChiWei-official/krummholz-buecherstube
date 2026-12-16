@@ -6,7 +6,7 @@
 
 | 方式 | 关系记在哪 | 代表 |
 |---|---|---|
-| 顺序存储 | 下标相邻**隐含**关系 | [[Sequential List]]、[[Binary Tree]] §顺序存储 |
+| 顺序存储 | 下标相邻**隐含**关系 | [[library/S_fold/Sequential List]]、[[Binary Tree]] §顺序存储 |
 | 链式存储 | 指针**显式**记关系 | [[Linked List]]、[[Storage of Tree]]、[[Adjacency List]] |
 | 索引存储 | 主表 $+$ 索引表（关键字 → 地址） | 408 只考概念 |
 | 散列存储 | 散列函数**算出**地址 | [[Hash Table]] |

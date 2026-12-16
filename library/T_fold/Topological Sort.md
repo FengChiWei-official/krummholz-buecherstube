@@ -21,3 +21,5 @@ DAG 的线性序：每条边 $u\to v$ 都要求 $u$ 排在 $v$ 前。**有环 �
 
 ---
 ## **Related**
+
+[[Links of Verification]] — 验证给定排列只需 `pos[]` + 一次边扫描；唯一性另有一套判据

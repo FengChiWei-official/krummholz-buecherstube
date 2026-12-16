@@ -1,4 +1,11 @@
-## Text
+## Frame
+
+半开 `[l..r)`；固定长度 `p.size()`；窗口左端就是 `l = r - p.size()`（不需要 `+1`）。
+
+## 骨架
+
+### 计数数组版
+
 ```cpp
 class Solution {
 public:
@@ -12,21 +19,22 @@ public:
         // 1. 初始化：統計 p 的頻率
         for (char c : p) p_cnt[c - 'a']++;
 
-        // 2. 開始滑動窗口
-        for (int r = 0; r < s.size(); r++) {
-            // 【進窗】：右指針進入，更新頻率
-            s_cnt[s[r] - 'a']++;
+        // 2. 開始滑動窗口：window = [l, r)
+        int l = 0, r = 0;
+        while (r < (int)s.size()) {
+            // 【進窗】：取 s[r]，然後 r++
+            s_cnt[s[r++] - 'a']++;
 
-            // 【出窗】：當窗口大小超過 p.size()，左指針必須移動
-            // 這裡 left 隱式為 r - p.size() + 1
-            if (r >= p.size()) {
-                s_cnt[s[r - p.size()] - 'a']--;
+            // 【出窗】：窗口長度超過 p.size()，左指針必須移動
+            // 半開 frame：長度 = r - l，位置就是 l 本身
+            if (r - l > (int)p.size()) {
+                s_cnt[s[l++] - 'a']--;
             }
 
-            // 【結算】：比較兩個頻率數組是否完全一致
+            // 【結算】：長度已等於 p.size()，比較兩個頻率數組是否完全一致
             // vector 的 == 運算符已經重載過，會比較內容是否相同，複雜度 O(26)
-            if (s_cnt == p_cnt) {
-                ans.push_back(r - p.size() + 1);
+            if (r - l == (int)p.size() && s_cnt == p_cnt) {
+                ans.push_back(l);
             }
         }
 
@@ -37,6 +45,8 @@ public:
 
 
 
+### 哈希表 + satisfy 版
+
 ```cpp
 vector<int> findAnagrams(string s, string p) {
     unordered_map<char, int> target;
@@ -46,15 +56,16 @@ vector<int> findAnagrams(string s, string p) {
     int satisfy = 0; // 有多少種字符的數量已經完全匹配了
     vector<int> ans;
 
-    for (int r = 0; r < s.size(); r++) {
-        char cur = s[r];
+    int l = 0, r = 0;            // window is [l, r)
+    while (r < (int)s.size()) {
+        char cur = s[r++];
         if (target.count(cur)) {
             window[cur]++;
             if (window[cur] == target[cur]) satisfy++;
         }
 
-        if (r >= p.size()) {
-            char out = s[r - p.size()];
+        if (r - l > (int)p.size()) {
+            char out = s[l++];
             if (target.count(out)) {
                 if (window[out] == target[out]) satisfy--;
                 window[out]--;
@@ -62,8 +73,8 @@ vector<int> findAnagrams(string s, string p) {
         }
 
         // 當滿足條件的字符種類數等於 target 的大小時，說明找到了
-        if (satisfy == target.size()) {
-            ans.push_back(r - p.size() + 1);
+        if (r - l == (int)p.size() && satisfy == (int)target.size()) {
+            ans.push_back(l);
         }
     }
     return ans;
@@ -75,3 +86,7 @@ vector<int> findAnagrams(string s, string p) {
 
 ## Thoughts
 [[Bucketing Chars]] -> [[Bucketing with Vector]]
+
+## 所属
+
+[[Sliding Window Algorithm]] · [[Two Points]]

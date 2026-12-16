@@ -1,3 +1,20 @@
+## Definition
+
+第一个 `a[i] > target` 的下标；不存在时返回 `n`。半开 `[l..r)`，`r = n`。
+
+## 静态建模
+
+- `[0..l)`：`<= target`；`[r..n)`：`> target`；`[l..r)` 未知。
+- `m = l + (r - l) / 2`。
+
+## 循环不变量
+
+`[0..l)` 全部 `<= target`，`[r..n)` 全部 `> target`；答案在 `[l..r)`。
+
+## 终止与收敛
+
+`l == r`；返回 `l`。
+
 ## Templates
 
 ```cpp
@@ -7,7 +24,7 @@ vector<int> nums;
 int target;
 
 //
-int l = 0; r = nums.size();
+int l = 0, r = nums.size();
 while(l<r) {
 	int m = l + (r-l)/2; // Attention! Out of Limit
 	// int vm = nums[m]; no need, just one time.
@@ -24,3 +41,7 @@ while(l<r) {
 
 return l;
 ```
+
+## 相关
+
+[[Binary Search for Boundaries]] · [[Lower Bound]] · [[Equal Bounds]] · [[Two Points]]

@@ -29,4 +29,4 @@ $O(n)$ 时间 / $O(h)$ 递归栈；全局量是 $O(1)$ 的额外空间。
 
 ## 相关
 
-[[Postorder Traversal]] · [[DFS Template]] · [[408 数据结构-算法设计题考点地图]]
+[[Postorder Traversal]] · [[Graph DFS Template]] · [[408 数据结构-算法设计题考点地图]]
