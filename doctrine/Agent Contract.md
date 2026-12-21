@@ -1,6 +1,6 @@
 # Agent Contract
 
-> 版本：v10（2026-12-04）。
+> 版本：v11（2026-12-21）。
 > 同步组：本文件是 [[Vault Extension]] §同步面 T2（判据清单）/ T3（硬门）/ T5（命令与退出码）/ T13（内容边界）的连带文件；语义变化按 T9。
 
 Self-contained handover contract for an AI (or a new human) with **zero history**.
@@ -27,8 +27,24 @@ take over correctly. Deeper why: [[Vault Design]]; operational procedures:
 | `python3 tools/vault.py random [--scope …] [--seed N]` | 问箱 material (S9): one note + its backlinks |
 | `python3 tools/vault.py suggest NAME [--n 3]` | candidate links for a note, one why-line each (S2) |
 | `python3 tools/vault.py rename OLD NEW [--apply]` | rename a note + cascade every inbound wikilink (dry-run; refuses a name collision, a path separator, a root contract file, and a file inside `zzz_output/`) |
-| `python3 tools/vault.py new NAME [--zone Z] [--source S] [--apply]` | create a note from a scaffold: zone from state, genre from the name, template from `tools/vault.toml [templates]` (dry-run; refuses a name collision, a genre name outside its home, and `material` without `source:`) |
+| `python3 tools/vault.py new NAME [--zone Z] [--source S] [--apply]` | create a note from a scaffold: zone from state, genre from the name, template from `tools/vault.toml [templates]` (dry-run; refuses a name collision, a genre name outside its home, and `material` without `source:`); a `<Topic> Journal` only lands under `library/Journals/` |
 | `python3 tools/trend_radar.py …` | daily intel flow (see `.agent/skills/trend-radar/SKILL.md`) |
+
+**Which Python? `tools/py.sh`, never a guess.** `python3` is whatever the system
+ships — on this repo's own machines it has no `pytest` and may predate `tomllib`,
+while the interpreter that works is a venv, an activated conda/mamba env or a
+uv-managed build. So the tools are run through one resolver:
+
+    tools/py.sh --show                 # the interpreter, where it came from, pytest status
+    tools/py.sh tools/vault.py check   # run any tool
+    tools/py.sh -m pytest -q           # run the suite
+
+Ladder: `$VAULT_PYTHON` → `.venv`/`venv` → `$CONDA_PREFIX` → `python3`/`python` on
+PATH → `uv`. A candidate only wins if it imports `tomllib` (3.11+). pytest is
+supplied by `uv run --with pytest` when the winner lacks it; with neither, the
+script exits 2 and prints the install command. It never silently substitutes a
+different interpreter, and "no module named pytest" is not a verdict that the
+suite cannot run.
 
 Every subcommand accepts `--json` (one JSON document on stdout, nothing else) and
 `--strict` (a missing config/list file becomes a fatal error instead of a warning).
@@ -58,6 +74,12 @@ A downstream pipe closed early (`python3 tools/vault.py … | head`) ends the pr
 There are no status fields, no `status/*` tags, no `topic/*` tags, no frontmatter
 beyond `aliases:` and `source:`. Do not invent a second state store — a fact that is
 not in a note is not in the system.
+
+A `<Topic> Journal` (`library/Journals/`) is the long line, not state: `## Outline`
+is the aim, `## Todos` links the short-line todo notes that hang under it, and
+`## Stage reports` accumulates stage reports (a finished todo moves here as an
+appendix and its note moves to `a_sticker/todos/archived/`). No checkboxes, no
+status fields — a second state store is still forbidden.
 
 ## 3. What you may do directly (structural actions)
 
@@ -116,7 +138,7 @@ not in a note is not in the system.
 
 | command | expected |
 |---|---|
-| `python3 tools/vault.py check` | hard gates (G1 root drained / G2 material `source:` / G3 NEW unresolved wikilinks) green → exit 0; report-level I1a/I1b/I1c, I2, I3, I4, I5, I6, I7, I8, I9, D21 lines carry counts that should trend down, never block |
+| `python3 tools/vault.py check` | hard gates (G1 root drained / G2 material `source:` / G3 NEW unresolved wikilinks) green → exit 0; report-level I1a/I1b/I1c, I2, I3, I4, I5, I6, I7, I8, I9, I10, D21 lines carry counts that should trend down, never block |
 | `python3 tools/vault.py triage` | 6 category counts; every line is a *prompt*, not a verdict |
 | `python3 tools/vault.py status` | rhythm line, git state, check summary, trunk counts, numbered moves |
 | `python3 tools/vault.py rawindex --check` | the same rule registry as `check`, trunk-facing |
@@ -124,8 +146,10 @@ not in a note is not in the system.
 | `python3 tools/vault.py new NAME --zone Z` | the landing path, the scaffold, the rendered content, the todo hook, and every refusal/warning — nothing is written without `--apply` |
 | `python3 tools/vault.py docs-check --against HEAD` | triggered sync rows and the co-owner files they are missing; `--gate` makes it exit 1 |
 | `python3 tools/trend_radar.py verify` | the day's snapshot + report + index + leaderboards |
+| `tools/py.sh --show` | the interpreter this machine actually has, where it came from, and whether it can import pytest — run this before concluding anything about a missing module |
+| `tools/py.sh -m pytest -q` | the suite (pytest supplied through `uv run --with pytest` when the resolved interpreter lacks it) |
 
-`check` before and after any structural change. `python3 -m pytest -q` runs the
+`check` before and after any structural change. `tools/py.sh -m pytest -q` runs the
 tool's own suite (`tests/`), including a fixture vault and `tests/test_docs.py`
 (doc↔tool consistency: rule ids, no ghost ids or id ranges, no threshold value
 copies, sync-map id parity, doctrine headers).

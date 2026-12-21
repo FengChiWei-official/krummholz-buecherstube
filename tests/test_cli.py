@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import re
 import signal
 import subprocess
 import sys
@@ -225,11 +226,29 @@ def test_learning_rules_are_quiet_without_the_sections(vault):
     assert "whitelist_unresolved.txt" in strict.stdout
 
 
+def test_i10_reports_unhung_closed_and_foreign_short_lines(vault):
+    journals = vault / "library" / "Journals"
+    journals.mkdir(parents=True)
+    (journals / "Test Journal.md").write_text(
+        "## Todos\n\n- [[Open Todo]]\n- [[Done Todo]]\n- [[Node A]]\n", encoding="utf-8")
+    todos = vault / "a_sticker" / "todos"
+    (todos / "Open Todo.md").write_text("- [ ] a\n", encoding="utf-8")
+    (todos / "Done Todo.md").write_text("- [x] a\n", encoding="utf-8")
+    (todos / "Orphan Todo.md").write_text("- [ ] b\n", encoding="utf-8")
+    proc = run_vault(vault, "check")
+    assert "未挂长线: 1 | 结项候选: 1 | 短线非 todo: 1" in proc.stdout
+    assert "结项候选: Done Todo (全部勾完, 该进阶段报告)" in proc.stdout
+    assert "未挂长线: Orphan Todo" in proc.stdout
+    assert "短线非 todo: Node A" in proc.stdout
+
+
 def test_status_renders_dash_when_nothing_to_measure(vault):
     proc = run_vault(vault, "status")
     assert proc.returncode == 0
     assert "- 上次产出: —" in proc.stdout
-    assert "- 上次聚簇: 今天" in proc.stdout
+    # 聚簇 reads git-or-mtime: "今天" on a fresh checkout, "N 天前" on a machine
+    # whose fixture mtimes are old (copytree keeps them). Both are the same render.
+    assert re.search(r"^- 上次聚簇: (今天|\d+ 天前)$", proc.stdout, re.M), proc.stdout
 
 
 def test_status_json_is_self_describing(vault):

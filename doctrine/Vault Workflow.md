@@ -1,6 +1,6 @@
 # Vault Workflow
 
-> 版本：v10（2026-12-04）。
+> 版本：v11（2026-12-21）。
 > 同步组：改本文件语义按 [[Vault Extension]] §同步面 T9（新 D 号 + 重新生成记忆底座卡）；§AI 边界 的改动另按 T13。
 
 ## Definition
@@ -36,7 +36,7 @@
 
 规则：每簇必须有一句你写的共性，否则不进 Index。登记边（Raw Index → Node）AI 可直接追加（D22）；Index → Node 须你批准。
 
-## 场景（10 个）
+## 场景（11 个）
 
 | # | 场景 | 关键动作 |
 |---|---|---|
@@ -50,6 +50,7 @@
 | S8 | 决策调研类 | 产出进 `archives/work/`，AI 可代笔，你审 |
 | S9 | 问箱 | 随机笔记 + backlink → 补链接；**产出直接落为 Links 卡，不另记账**；问箱后 AI 提名最成熟 Links 卡供成文决策 |
 | S10 | AI 报告挂载 | 进 `work/` + 登记；可提取的点走 S2 |
+| S11 | 短线结项 / 长线 | todo 全勾 → `check` 的 I10 报「结项候选」→ 写进 `Journal` 的 `## Stage reports` 当前阶段附录（`- [[<Topic> Todo]] — 一句话`）+ 笔记移入 `a_sticker/todos/archived/`（owner 签字）+ 从 `## Todos` 删掉 |
 
 ## 产出（B7 已裁决）
 
@@ -97,6 +98,7 @@
 6. **悬空链接是钩子**，不是错误。它标记「这张卡该存在」；`check` 只拦**新增**的（baseline 白名单在 `tools/vault.toml` 的 `whitelist_unresolved`）。
 7. **登记边 ≠ 分类**：Raw Index 说「它在这」，不说「它是什么」。归属可改可争议，第二归属由 Index 承载。
 8. **半成品只靠时间窗识别**：时间窗内创建 + 零出链 + 零挂钩（A1）。三条同时成立才报——这是启发式，不是判决。
+9. **长线靠结项，不靠状态字段**：todo 的状态只有勾选；Journal 只积累阶段报告——结项是移动，不是新字段。
 
 ### 约定（写在文档里，不自动化）
 
@@ -104,7 +106,8 @@
 - **D10-P3**：一个粗 Raw Index 装**几个**簇；细结构（簇 + 共性）进 Index。绝不每簇一个 Raw Index。
 - **`-MOC` 是 index 体裁**：名字以 `-MOC` 结尾的笔记与 `Index of*` 同属 `library/Index/`。
 - **todos 登记是体裁例外**：`a_sticker/todos/Index of Todos.md` 是 todo 树的登记册，不套 library 的体裁规则。
-- **`triage` 的六个类别**：`root` / `todo_stale` / `halfdone` / `unhooked`（root 队列无 todo 挂钩，S5 防丢）/ `genre`（体裁错位）/ `dead_todo`（`- [x]` 指向不存在的名字）。前三类写在 S1–S10 里，后三类是工具新增，等价重要。
+- **Journal 的 Todos 只挂 todo**：`## Todos` 只放 `a_sticker/todos/` 顶层 todo 笔记；挂别的笔记 = 体裁错误（I10 报「短线非 todo」）。
+- **`triage` 的六个类别**：`root` / `todo_stale` / `halfdone` / `unhooked`（root 队列无 todo 挂钩，S5 防丢）/ `genre`（体裁错位）/ `dead_todo`（`- [x]` 指向不存在的名字）。前三类写在 S1–S11 里，后三类是工具新增，等价重要。
 - **`rawindex --top` 默认 10**（`rawindex_top` in `tools/vault.toml`）：L0 提议只列前 N 条，别一次看 500 条。
 - **todo 老化只看顶层文件 mtime**，`a_sticker/todos/archived/` 豁免。
 - **`--sync` 默认 dry-run**：确认输出后再加 `--apply`。

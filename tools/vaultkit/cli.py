@@ -27,9 +27,14 @@ from .config import Config, ConfigError, load as load_config
 
 
 def _git(root: Path, args: list):
-    """Run one git command; return stdout, or None when git/repo is unavailable."""
+    """Run one git command; return stdout, or None when git/repo is unavailable.
+
+    `core.quotePath=false` matters: the default quotes and octal-escapes every
+    non-ASCII path, so a CJK-named note would never match the plain path the
+    sync map and the first-seen index compare against.
+    """
     try:
-        proc = subprocess.run(["git", "-C", str(root), *args],
+        proc = subprocess.run(["git", "-C", str(root), "-c", "core.quotePath=false", *args],
                               capture_output=True, text=True, timeout=30)
     except (OSError, subprocess.SubprocessError):
         return None
@@ -260,6 +265,8 @@ def _role_of(g: model.Graph, cfg: Config, path) -> str:
         return "material"
     if rel.startswith(cfg.paths["todos"] + "/"):
         return "todo"
+    if rel.startswith(cfg.paths["journals"] + "/"):
+        return "journal"
     if path in set(g.nodes):
         return "node"
     return "other"
@@ -1183,14 +1190,14 @@ def collect_triage(cfg: Config, g: model.Graph) -> dict:
             continue
         gname = cfg.genre(p.stem)
         home = {"raw": cfg.zones["raw"], "index": cfg.zones["index"],
-                "links": cfg.zones["links"]}.get(gname)
+                "links": cfg.zones["links"], "journal": cfg.zones["journal"]}.get(gname)
         sub = p.relative_to(cfg.root).parts[1]
         if home and sub != home:
             findings["genre"].append(f"体裁错位: {rel} ({gname} 应在 {cfg.paths['library']}/{home}/)")
         if gname == "node" and not sub.endswith(cfg.zones["node_suffix"]):
             findings["genre"].append(f"体裁错位: {rel} (node 应在 <fold>)")
 
-    # 6. dead todo links
+    # 7. dead todo links
     basenames = g.resolvable()
     for p in sorted(cfg.todos_dir.glob("*.md")):
         text = g.notes[p]
@@ -1799,7 +1806,7 @@ def _zone_target(cfg: Config, zone: str, genre: str, name: str):
     """(directory, template key) for a zone plus the name's genre."""
     if zone == "library":
         home = {"raw": cfg.zones["raw"], "index": cfg.zones["index"],
-                "links": cfg.zones["links"]}
+                "links": cfg.zones["links"], "journal": cfg.zones["journal"]}
         sub = home.get(genre) or _fold_for(cfg, name)
         return f"{cfg.paths['library']}/{sub}", (genre if genre in home else "node")
     if zone == "material":
@@ -1879,7 +1886,8 @@ def collect_new(cfg: Config, g: model.Graph, args) -> dict:
     data["genre"] = genre
     home = {"raw": f"{cfg.paths['library']}/{cfg.zones['raw']}",
             "index": f"{cfg.paths['library']}/{cfg.zones['index']}",
-            "links": f"{cfg.paths['library']}/{cfg.zones['links']}"}
+            "links": f"{cfg.paths['library']}/{cfg.zones['links']}",
+            "journal": f"{cfg.paths['library']}/{cfg.zones['journal']}"}
     if genre in home and zone != "library":
         data["error"] = (f"`{name}` 的体裁是 {genre}（名字决定体裁），只能落在 {home[genre]}/"
                          "——去掉 --zone，或写 --zone library")
@@ -1938,7 +1946,7 @@ def collect_new(cfg: Config, g: model.Graph, args) -> dict:
             return data
         data["todo_file"] = _rel(cfg, todo_note)
         data["todo_line"] = f"- [ ] [[{name}]] — {args.todo.strip()}"
-    elif zone != "todos":
+    elif zone != "todos" and genre != "journal":
         data["warnings"].append("没挂 todo 钩子：未完成的活必须在 todo 树里写 "
                                 "`- [ ] [[NAME]] — 5–10 词续写说明`（硬规则 5）")
 
@@ -2053,7 +2061,7 @@ rules appear in `rawindex --check` and in the `status` check summary.
   hard gates (G1/G2/G3) — any finding exits 1
     G1 root drained; G2 every `archives/material/` note has a real `source:`;
     G3 no NEW unresolved wikilink (a dangling link is a hook; only NEW blocks)
-  report-level (I1a…I9, D21) — weekly increments, never block. The vault's own
+  report-level (I1a…I10, D21) — weekly increments, never block. The vault's own
     rule is 门常红 = 门失效, so exactly 3 gates exist and no more.
 
 Change a rule → also update the docs named by sync-map row T2 (README §工具,
@@ -2196,7 +2204,7 @@ Dry-run by default (P6): nothing is written without --apply.
 
 Zone from STATE (AGENTS hard rule 2), genre from NAME (rule 4, name > path):
   root      (default)  the entry queue — reversible, but triage will list it
-  library              Raw / Index / Links by the name's genre, else <A–Z>_fold
+  library              Raw / Index / Links / Journals by the name's genre, else <A–Z>_fold
                        (a leading digit and CJK each get their own fold — the
                        names live in tools/vault.toml [zones])
   material             archives/material/ — needs --source (G2 hard gate)

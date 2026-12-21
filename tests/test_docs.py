@@ -468,3 +468,24 @@ def test_docs_check_is_quiet_on_a_synced_tree(tmp_path):
     proc = run_vault(root, "docs-check", "--gate")
     assert proc.returncode == 0
     assert "OK — every triggered sync row carries its co-owners" in proc.stdout
+
+
+def test_a_cjk_named_co_owner_counts_as_touched(tmp_path):
+    """git quotes non-ASCII paths by default; the sync map compares plain ones."""
+    root = _git_repo(tmp_path, 'Rule("G1", "hard", "G1 root", fn)\n')
+    card = root / "a_sticker" / "or" / "记忆底座-首批卡片.md"
+    card.parent.mkdir(parents=True)
+    card.write_text("card\n", encoding="utf-8")
+    run = ["git", "-C", str(root)]
+    subprocess.run([*run, "add", "-A"], check=True, capture_output=True)
+    subprocess.run([*run, "-c", "user.email=t@t", "-c", "user.name=t",
+                    "commit", "-qm", "card"], check=True, capture_output=True)
+    card.write_text("card, edited\n", encoding="utf-8")
+    (root / "tools" / "vaultkit" / "rules.py").write_text(
+        'Rule("G1", "hard", "G1 root", fn)\nRule("Z9", "report", "Z9 假", fn)\n',
+        encoding="utf-8")
+
+    proc = run_vault(root, "docs-check")
+    missing = [ln for ln in proc.stdout.splitlines() if ln.startswith("  - ")]
+    assert "  - README.md" in missing, proc.stdout
+    assert not any("记忆底座" in ln for ln in missing), proc.stdout

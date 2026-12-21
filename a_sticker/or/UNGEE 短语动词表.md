@@ -194,109 +194,109 @@
 
 ### UNGEE 同难度补充短语动词表
 
-| 短语 | 释义 | 出处 | 备注 |
-|---|---|---|---|
-| act on | 依……行事；对……起作用 | AI 补充 | 区分原表 `act out` |
-| add up to | 总计达；归根结底意味着 | AI 补充 | 与原表 `amount to` 近义 |
-| allow for | 考虑到；为……留出余地 | AI 补充 | 完形/阅读高频，同 `take account of` |
-| arise from | 由……引起；产生于 | AI 补充 | 与原表 `stem from` / `derive from` 同义 |
-| ascribe … to | 把……归因于 | AI 补充 | 正式；对应原表 `be attributable to` |
-| attend to | 处理；照料；专心于 | AI 补充 | 一词多义考点 |
-| avail oneself of | 利用（机会/资源） | AI 补充 | 偏正式，相当于正式版 `draw on` |
-| back down | 退让；放弃立场 | AI 补充 | 常与 `refuse to back down` 连用 |
-| bail out | 紧急财政援助（企业/银行）；保释 | AI 补充 | 经济类阅读高频 |
-| bank on | 指望；依赖 | AI 补充 | 与原表 `rely on` / `rest on` 同义 |
-| be bent on | 一心想要；执意于 | AI 补充 | 系表；比原表 `be out to` 更正式 |
-| be conducive to | 有助于；有益于 | AI 补充 | 系表；大作文高分替换 `be good for` |
-| be contingent on | 取决于；视……而定 | AI 补充 | 系表；与原表 `rest on` 对应 |
-| be devoid of | 完全缺乏；没有 | AI 补充 | 系表；偏正式 |
-| be endowed with | 天生具备；被赋予 | AI 补充 | 系表；常用于能力/资源描写 |
-| be immune to | 免受……影响；对……免疫 | AI 补充 | 系表；完形/阅读高频 |
-| be prone to | 易于……；有……倾向 | AI 补充 | 系表；与原表 `be inclined to` 近义（常接负面） |
-| be susceptible to | 易受……影响；易患 | AI 补充 | 系表；阅读高频考点 |
-| bear on | 与……有关；对……有影响 | AI 补充 | 亦作 `bear upon`；熟词僻义 |
-| boil down to | 归结为；实质上是 | AI 补充 | 阅读主旨句高频 |
-| branch out | 拓展新业务；涉足新领域 | AI 补充 | 商业类文章常见 |
-| bring about | 引起；导致 | AI 补充 | 因果衔接核心；替换 `cause` |
-| brush aside | 漠视；对……不予理会 | AI 补充 | 亦作 `brush off` |
-| capitalize on | 充分利用；趁机从……获利 | AI 补充 | 经济/商业高频，比 `use` 高级 |
-| cash in on | 趁机利用；靠……牟利 | AI 补充 | 含轻微贬义；可对照原表 `rake in` |
-| clamp down on | 严厉打击；取缔 | AI 补充 | 与原表 `crack down` 近义 |
-| cling to | 紧抓；墨守（旧观念） | AI 补充 | 常接 `tradition` / `hope` |
-| come under fire | 遭到严厉批评 | AI 补充 | 动宾习惯搭配；新闻阅读高频 |
-| conform to | 遵守；符合（标准/规范） | AI 补充 | 与原表 `comply with` / `abide by` 同义 |
-| cut corners | 偷工减料；走捷径省事 | AI 补充 | 习惯搭配；多带贬义 |
-| dispense with | 省去；免除；不再使用 | AI 补充 | 完形高频；同 `do without` |
-| do away with | 废除；消除 | AI 补充 | 常接制度、限制等 |
-| double down on | 加倍投入；更加坚定地做 | AI 补充 | 近年外刊极高频 |
-| drag on | 拖延；冗长地持续 | AI 补充 | 常用于谈判、诉讼等 |
-| dwell on | 老是想着；详述 | AI 补充 | 常用于否定 `don't dwell on` |
-| embark on | 着手；开始从事（新事业） | AI 补充 | 正式；比 `start` 高级 |
-| factor in | 把……考虑在内 | AI 补充 | 与原表 `take account of` 同义 |
-| fall back on | 求助于；退而依靠 | AI 补充 | 区分原表 `fall short of` |
-| fend off | 抵挡；勉强避开（攻击/批评） | AI 补充 | 可对照 `ward off` |
-| fizzle out | 虎头蛇尾；逐渐失败 | AI 补充 | 与原表 `peter out` 高度近义 |
-| frown upon | 不赞成；对……皱眉 | AI 补充 | 亦作 `frown on`；态度题高频 |
-| gear up for | 为……做好准备 | AI 补充 | 常作 `be geared up for` |
-| get around | 规避（规则）；传开 | AI 补充 | 常用于 `get around regulations` |
-| give way to | 让步；被……取代 | AI 补充 | 原表 `give in to` 近义，常指新旧交替 |
-| gloss over | 掩饰；对……轻描淡写 | AI 补充 | 外刊/阅读高频态度词 |
-| grapple with | 努力解决；与……搏斗 | AI 补充 | 相当于高阶版 `cope with` |
-| guard against | 防范；提防 | AI 补充 | 作文建议段常用 |
-| hinge on | 取决于；以……为转移 | AI 补充 | 亦作 `hinge upon`；同 `rest on` |
-| hold back | 抑制；阻碍；隐瞒 | AI 补充 | 一词多义 |
-| infringe on | 侵犯（权利）；违背 | AI 补充 | 亦作 `infringe upon`；对照原表 `impinge on` |
-| iron out | 消除（分歧）；解决（小问题） | AI 补充 | 常用于 `iron out differences` |
-| keep pace with | 跟上；与……并驾齐驱 | AI 补充 | 作文高频，常接时代/技术 |
-| keep tabs on | 密切关注；监视 | AI 补充 | 外刊地道表达 |
-| lash out at | 猛烈抨击；痛斥 | AI 补充 | 态度强硬；对照原表 `rage against` |
-| live up to | 达到（预期）；不辜负 | AI 补充 | 原表 `fall short of` 经典反义 |
-| lose sight of | 忽略；忘记（初衷/重点） | AI 补充 | 对应原表 `keep in mind` 反义 |
-| make do with | 凑合；勉强应付 | AI 补充 | 与原表 `manage on` 语境相近 |
-| map out | 详细规划；勾勒出 | AI 补充 | 常接 `strategy` / `future` |
-| measure up to | 达到标准；比得上 | AI 补充 | 与 `live up to` 同义 |
-| mull over | 仔细考虑；反复琢磨 | AI 补充 | 与原表 `weigh up` 近义 |
-| opt out of | 选择退出 | AI 补充 | 与原表 `contract out of` / `pull out of` 同义 |
-| pan out | （事情）发展；结果成功 | AI 补充 | 常用于 `how things pan out` |
-| pave the way for | 为……铺平道路 | AI 补充 | 动宾习惯搭配；阅读/作文均高频 |
-| phase out | 逐步淘汰；分阶段取消 | AI 补充 | 政策/环保/经济类极高频 |
-| pin down | 明确确定；牵制 | AI 补充 | 常用于 `hard to pin down` |
-| preside over | 主持；掌管（会议/局势） | AI 补充 | 偏正式 |
-| prevail over | 胜过；占优势 | AI 补充 | 正式；常用于理念或竞争 |
-| pull off | 成功完成（困难的事） | AI 补充 | 区分原表 `pull out of` |
-| push back against | 抵制；反驳 | AI 补充 | 近年外刊高频 |
-| ramp up | 加大力度；提高（产量/投入） | AI 补充 | 与原表 `step up` / `beef up` 同义 |
-| reckon with | 正视；认真处理 | AI 补充 | 常作 `a force to be reckoned with` |
-| resort to | 诉诸；求助于（某种手段） | AI 补充 | 完形/阅读高频，后接动名词/名词 |
-| ride out | 安全度过（危机/风暴） | AI 补充 | 常与原表 `keep afloat` 同一语境出现 |
-| root out | 根除；彻底清除 | AI 补充 | 同 `stamp out` |
-| rule out | 排除……的可能性 | AI 补充 | 推理判断高频 |
-| run counter to | 与……背道而驰 | AI 补充 | 与原表 `depart from` 近义 |
-| scrape by | 勉强糊口；勉强过关 | AI 补充 | 与原表 `manage on` 语境相近 |
-| set aside | 留出；搁置；驳回（裁决） | AI 补充 | 法律/经济文一词多义 |
-| shed light on | 阐明；使……更容易理解 | AI 补充 | 动宾习惯搭配；亦作 `throw light on` |
-| shore up | 支撑；巩固；挽救 | AI 补充 | 与原表 `beef up` / `keep afloat` 近义 |
-| shy away from | 回避；畏缩 | AI 补充 | 与原表 `steer clear of` 近义 |
-| snap up | 抢购；急忙抓紧 | AI 补充 | 与原表 `buy up` 近义 |
-| spell out | 详细说明；明确指出 | AI 补充 | 强调“讲透、讲清楚” |
-| spring up | 迅速涌现；突然兴起 | AI 补充 | 与原表 `crop up` 同义 |
-| square with | 与……一致；相符 | AI 补充 | 与原表 `coincide with` 近义 |
-| stave off | 延缓；暂时避开（危机/衰退） | AI 补充 | 外刊高频，比 `avoid` 精准 |
-| subscribe to | 赞同（观点/理论）；订阅 | AI 补充 | 考研熟词僻义经典考点 |
-| taper off | 逐渐减少；减弱 | AI 补充 | 与原表 `peter out` 近义 |
-| tide over | 帮助……渡过难关 | AI 补充 | 常见 `tide sb over` |
-| touch on | 简略提及；涉及 | AI 补充 | 区分深入讨论 `dwell on` |
-| usher in | 开启；宣告……的到来 | AI 补充 | 常用于 `usher in a new era` |
-| veer away from | 避开；偏离（方向/话题） | AI 补充 | 与原表 `depart from` 近义 |
-| vie for | 争夺；竞争 | AI 补充 | 后接抽象目标（市场/注意力） |
-| vouch for | 为……担保；证明……可靠 | AI 补充 | 法律/商业语境常见 |
-| ward off | 避开；挡住（疾病/危险） | AI 补充 | 作文/阅读常用 |
-| water down | 淡化；削弱（法案/措辞/标准） | AI 补充 | 外刊比喻高频 |
-| weed out | 剔除；淘汰（不合格者） | AI 补充 | 原表 `single out` 对应淘汰面 |
-| whittle down | 逐步削减（开支/名单） | AI 补充 | 与原表 `scale back` / `cut back` 近义 |
-| write off | 注销（坏账）；把……视作无用而放弃 | AI 补充 | 经济/评论常用 |
-| yield to | 屈服于；让位于 | AI 补充 | 正式版 `give in to` |
-| zero in on | 聚焦于；瞄准 | AI 补充 | 亦作 `hone in on` |
+| 短语                | 释义                | 出处    | 备注                                       |
+| ----------------- | ----------------- | ----- | ---------------------------------------- |
+| act on            | 依……行事；对……起作用      | AI 补充 | 区分原表 `act out`                           |
+| add up to         | 总计达；归根结底意味着       | AI 补充 | 与原表 `amount to` 近义                       |
+| allow for         | 考虑到；为……留出余地       | AI 补充 | 完形/阅读高频，同 `take account of`              |
+| arise from        | 由……引起；产生于         | AI 补充 | 与原表 `stem from` / `derive from` 同义       |
+| ascribe … to      | 把……归因于            | AI 补充 | 正式；对应原表 `be attributable to`             |
+| attend to         | 处理；照料；专心于         | AI 补充 | 一词多义考点                                   |
+| avail oneself of  | 利用（机会/资源）         | AI 补充 | 偏正式，相当于正式版 `draw on`                     |
+| back down         | 退让；放弃立场           | AI 补充 | 常与 `refuse to back down` 连用              |
+| bail out          | 紧急财政援助（企业/银行）；保释  | AI 补充 | 经济类阅读高频                                  |
+| bank on           | 指望；依赖             | AI 补充 | 与原表 `rely on` / `rest on` 同义             |
+| be bent on        | 一心想要；执意于          | AI 补充 | 系表；比原表 `be out to` 更正式                   |
+| be conducive to   | 有助于；有益于           | AI 补充 | 系表；大作文高分替换 `be good for`                 |
+| be contingent on  | 取决于；视……而定         | AI 补充 | 系表；与原表 `rest on` 对应                      |
+| be devoid of      | 完全缺乏；没有           | AI 补充 | 系表；偏正式                                   |
+| be endowed with   | 天生具备；被赋予          | AI 补充 | 系表；常用于能力/资源描写                            |
+| be immune to      | 免受……影响；对……免疫      | AI 补充 | 系表；完形/阅读高频                               |
+| be prone to       | 易于……；有……倾向        | AI 补充 | 系表；与原表 `be inclined to` 近义（常接负面）         |
+| be susceptible to | 易受……影响；易患         | AI 补充 | 系表；阅读高频考点                                |
+| bear on           | 与……有关；对……有影响      | AI 补充 | 亦作 `bear upon`；熟词僻义                      |
+| boil down to      | 归结为；实质上是          | AI 补充 | 阅读主旨句高频                                  |
+| branch out        | 拓展新业务；涉足新领域       | AI 补充 | 商业类文章常见                                  |
+| bring about       | 引起；导致             | AI 补充 | 因果衔接核心；替换 `cause`                        |
+| brush aside       | 漠视；对……不予理会        | AI 补充 | 亦作 `brush off`                           |
+| capitalize on     | 充分利用；趁机从……获利      | AI 补充 | 经济/商业高频，比 `use` 高级                       |
+| cash in on        | 趁机利用；靠……牟利        | AI 补充 | 含轻微贬义；可对照原表 `rake in`                    |
+| clamp down on     | 严厉打击；取缔           | AI 补充 | 与原表 `crack down` 近义                      |
+| cling to          | 紧抓；墨守（旧观念）        | AI 补充 | 常接 `tradition` / `hope`                  |
+| come under fire   | 遭到严厉批评            | AI 补充 | 动宾习惯搭配；新闻阅读高频                            |
+| conform to        | 遵守；符合（标准/规范）      | AI 补充 | 与原表 `comply with` / `abide by` 同义        |
+| cut corners       | 偷工减料；走捷径省事        | AI 补充 | 习惯搭配；多带贬义                                |
+| dispense with     | 省去；免除；不再使用        | AI 补充 | 完形高频；同 `do without`                      |
+| do away with      | 废除；消除             | AI 补充 | 常接制度、限制等                                 |
+| double down on    | 加倍投入；更加坚定地做       | AI 补充 | 近年外刊极高频                                  |
+| drag on           | 拖延；冗长地持续          | AI 补充 | 常用于谈判、诉讼等                                |
+| dwell on          | 老是想着；详述           | AI 补充 | 常用于否定 `don't dwell on`                   |
+| embark on         | 着手；开始从事（新事业）      | AI 补充 | 正式；比 `start` 高级                          |
+| factor in         | 把……考虑在内           | AI 补充 | 与原表 `take account of` 同义                 |
+| fall back on      | 求助于；退而依靠          | AI 补充 | 区分原表 `fall short of`                     |
+| fend off          | 抵挡；勉强避开（攻击/批评）    | AI 补充 | 可对照 `ward off`                           |
+| fizzle out        | 虎头蛇尾；逐渐失败         | AI 补充 | 与原表 `peter out` 高度近义                     |
+| frown upon        | 不赞成；对……皱眉         | AI 补充 | 亦作 `frown on`；态度题高频                      |
+| gear up for       | 为……做好准备           | AI 补充 | 常作 `be geared up for`                    |
+| get around        | 规避（规则）；传开         | AI 补充 | 常用于 `get around regulations`             |
+| give way to       | 让步；被……取代          | AI 补充 | 原表 `give in to` 近义，常指新旧交替                |
+| gloss over        | 掩饰；对……轻描淡写        | AI 补充 | 外刊/阅读高频态度词                               |
+| grapple with      | 努力解决；与……搏斗        | AI 补充 | 相当于高阶版 `cope with`                       |
+| guard against     | 防范；提防             | AI 补充 | 作文建议段常用                                  |
+| hinge on          | 取决于；以……为转移        | AI 补充 | 亦作 `hinge upon`；同 `rest on`              |
+| hold back         | 抑制；阻碍；隐瞒          | AI 补充 | 一词多义                                     |
+| infringe on       | 侵犯（权利）；违背         | AI 补充 | 亦作 `infringe upon`；对照原表 `impinge on`     |
+| iron out          | 消除（分歧）；解决（小问题）    | AI 补充 | 常用于 `iron out differences`               |
+| keep pace with    | 跟上；与……并驾齐驱        | AI 补充 | 作文高频，常接时代/技术                             |
+| keep tabs on      | 密切关注；监视           | AI 补充 | 外刊地道表达                                   |
+| lash out at       | 猛烈抨击；痛斥           | AI 补充 | 态度强硬；对照原表 `rage against`                 |
+| live up to        | 达到（预期）；不辜负        | AI 补充 | 原表 `fall short of` 经典反义                  |
+| lose sight of     | 忽略；忘记（初衷/重点）      | AI 补充 | 对应原表 `keep in mind` 反义                   |
+| make do with      | 凑合；勉强应付           | AI 补充 | 与原表 `manage on` 语境相近                     |
+| map out           | 详细规划；勾勒出          | AI 补充 | 常接 `strategy` / `future`                 |
+| measure up to     | 达到标准；比得上          | AI 补充 | 与 `live up to` 同义                        |
+| mull over         | 仔细考虑；反复琢磨         | AI 补充 | 与原表 `weigh up` 近义                        |
+| opt out of        | 选择退出              | AI 补充 | 与原表 `contract out of` / `pull out of` 同义 |
+| pan out           | （事情）发展；结果成功       | AI 补充 | 常用于 `how things pan out`                 |
+| pave the way for  | 为……铺平道路           | AI 补充 | 动宾习惯搭配；阅读/作文均高频                          |
+| phase out         | 逐步淘汰；分阶段取消        | AI 补充 | 政策/环保/经济类极高频                             |
+| pin down          | 明确确定；牵制           | AI 补充 | 常用于 `hard to pin down`                   |
+| preside over      | 主持；掌管（会议/局势）      | AI 补充 | 偏正式                                      |
+| prevail over      | 胜过；占优势            | AI 补充 | 正式；常用于理念或竞争                              |
+| pull off          | 成功完成（困难的事）        | AI 补充 | 区分原表 `pull out of`                       |
+| push back against | 抵制；反驳             | AI 补充 | 近年外刊高频                                   |
+| ramp up           | 加大力度；提高（产量/投入）    | AI 补充 | 与原表 `step up` / `beef up` 同义             |
+| reckon with       | 正视；认真处理           | AI 补充 | 常作 `a force to be reckoned with`         |
+| resort to         | 诉诸；求助于（某种手段）      | AI 补充 | 完形/阅读高频，后接动名词/名词                         |
+| ride out          | 安全度过（危机/风暴）       | AI 补充 | 常与原表 `keep afloat` 同一语境出现                |
+| root out          | 根除；彻底清除           | AI 补充 | 同 `stamp out`                            |
+| rule out          | 排除……的可能性          | AI 补充 | 推理判断高频                                   |
+| run counter to    | 与……背道而驰           | AI 补充 | 与原表 `depart from` 近义                     |
+| scrape by         | 勉强糊口；勉强过关         | AI 补充 | 与原表 `manage on` 语境相近                     |
+| set aside         | 留出；搁置；驳回（裁决）      | AI 补充 | 法律/经济文一词多义                               |
+| shed light on     | 阐明；使……更容易理解       | AI 补充 | 动宾习惯搭配；亦作 `throw light on`               |
+| shore up          | 支撑；巩固；挽救          | AI 补充 | 与原表 `beef up` / `keep afloat` 近义         |
+| shy away from     | 回避；畏缩             | AI 补充 | 与原表 `steer clear of` 近义                  |
+| snap up           | 抢购；急忙抓紧           | AI 补充 | 与原表 `buy up` 近义                          |
+| spell out         | 详细说明；明确指出         | AI 补充 | 强调“讲透、讲清楚”                               |
+| spring up         | 迅速涌现；突然兴起         | AI 补充 | 与原表 `crop up` 同义                         |
+| square with       | 与……一致；相符          | AI 补充 | 与原表 `coincide with` 近义                   |
+| stave off         | 延缓；暂时避开（危机/衰退）    | AI 补充 | 外刊高频，比 `avoid` 精准                        |
+| subscribe to      | 赞同（观点/理论）；订阅      | AI 补充 | 考研熟词僻义经典考点                               |
+| taper off         | 逐渐减少；减弱           | AI 补充 | 与原表 `peter out` 近义                       |
+| tide over         | 帮助……渡过难关          | AI 补充 | 常见 `tide sb over`                        |
+| touch on          | 简略提及；涉及           | AI 补充 | 区分深入讨论 `dwell on`                        |
+| usher in          | 开启；宣告……的到来        | AI 补充 | 常用于 `usher in a new era`                 |
+| veer away from    | 避开；偏离（方向/话题）      | AI 补充 | 与原表 `depart from` 近义                     |
+| vie for           | 争夺；竞争             | AI 补充 | 后接抽象目标（市场/注意力）                           |
+| vouch for         | 为……担保；证明……可靠      | AI 补充 | 法律/商业语境常见                                |
+| ward off          | 避开；挡住（疾病/危险）      | AI 补充 | 作文/阅读常用                                  |
+| water down        | 淡化；削弱（法案/措辞/标准）   | AI 补充 | 外刊比喻高频                                   |
+| weed out          | 剔除；淘汰（不合格者）       | AI 补充 | 原表 `single out` 对应淘汰面                    |
+| whittle down      | 逐步削减（开支/名单）       | AI 补充 | 与原表 `scale back` / `cut back` 近义         |
+| write off         | 注销（坏账）；把……视作无用而放弃 | AI 补充 | 经济/评论常用                                  |
+| yield to          | 屈服于；让位于           | AI 补充 | 正式版 `give in to`                         |
+| zero in on        | 聚焦于；瞄准            | AI 补充 | 亦作 `hone in on`                          |
 
 ---
 

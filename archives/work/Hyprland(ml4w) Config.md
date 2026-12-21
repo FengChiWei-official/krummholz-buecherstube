@@ -1,8 +1,8 @@
 ## Definition
-- [ ]
-- [ ] [[Kitty Config]]
+
+- [x] [[Kitty Config]]
 ## Fix
-- [ ] [[Trick keep hyprland and wayland plasma]]
+- [x] [[Trick keep hyprland and wayland plasma]]
 
 ---
 ## **Related**

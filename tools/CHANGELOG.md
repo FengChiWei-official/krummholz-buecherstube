@@ -2,6 +2,41 @@
 
 ## Unreleased
 
+Additive: `tools/py.sh`, one resolver for "which Python does this machine actually
+have". `python3` is often the bare system interpreter — no `pytest`, sometimes no
+`tomllib` — while the interpreter that works is a venv, an activated conda/mamba
+env or a uv build.
+
+- `tools/py.sh --show` prints the pick, its source and whether pytest imports;
+  `tools/py.sh -m pytest -q` runs the suite (pytest supplied through
+  `uv run --with pytest` when the winner lacks it); `tools/py.sh tools/vault.py …`
+  runs a tool. Ladder: `$VAULT_PYTHON` → `.venv`/`venv` → `$CONDA_PREFIX` →
+  `python3`/`python` on PATH → `uv`; no usable candidate = exit 2 with the install
+  command, never a silent substitution.
+- Guidance: `AGENTS.md` hard rule 12, `Agent Contract` §1 + §6,
+  `New Machine` §步骤 2/5 + §验收 + `VAULT_PYTHON` in §环境变量,
+  `Vault Extension` §改法配方 9, the vault-ops skill, `README` §工具.
+- T12's `paths_added` now covers `tools/*.sh`, so a new shell entry point is
+  registered like a new `*.py` one.
+- Fix: `_git` runs with `core.quotePath=false`. The default quotes and
+  octal-escapes non-ASCII paths, so `docs-check` never matched a CJK-named
+  co-owner (e.g. the memory-base card) and reported it unsynced, and the
+  first-seen index missed CJK notes entirely.
+
+Additive: a new genre for the long line. A `<Topic> Journal` note
+(`library/Journals/`, `[genres] journal_suffix`) carries `## Outline` /
+`## Todos` (the todo notes hanging under it) / `## Stage reports` (stage reports,
+a finished todo as an appendix) and holds **no checkbox state** — the todo tree
+stays the only state store (ledger **D44**, doctrine set **v11**).
+
+- `tools/vault.toml`: `[paths] journals`, `[genres] journal_suffix`,
+  `[templates] journal` (scaffold `template/journal-temp.md`; section names are
+  English). Prefix genres win, so `Index of Foo Journal` is still an Index.
+- `vault.py new --zone library`, plus the genre gate: a ` Journal` name lands in
+  `library/Journals/` and nowhere else (a journal name outside `library/`, or a
+  non-journal name inside `Journals/`, is 体裁错位). Role `journal`, triage genre
+  check, new report-level rule **I10** (未挂长线 / 结项候选 / 短线非 todo).
+
 Additive: binaries get an explicit home — a content boundary for assets (ledger
 **D42**, doctrine set **v9**), a new docs-sync row **T14** for repo-level skills,
 and the T10 env probe extended to the image skill's script.

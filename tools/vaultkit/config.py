@@ -79,6 +79,10 @@ class Config:
         return self.under("todos")
 
     @property
+    def journals_dir(self) -> Path:
+        return self.under("journals")
+
+    @property
     def doctrine_dir(self) -> Path:
         return self.under("doctrine")
 
@@ -103,6 +107,9 @@ class Config:
             return "index"
         if stem.startswith(g["links_prefix"]):
             return "links"
+        # Suffix genre last: 'Index of Foo Journal' stays an Index.
+        if stem.endswith(g["journal_suffix"]):
+            return "journal"
         return "node"
 
     def zone(self, path: Path) -> str | None:

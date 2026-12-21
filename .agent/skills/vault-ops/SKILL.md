@@ -15,11 +15,13 @@ Read in this order before acting:
 2. `README.md`
 3. `doctrine/Agent Contract.md` — entry commands, what you may do directly, what needs owner approval, never-do list, self-verification, bootstrap checklist
 4. `doctrine/Vault Design.md` — why the system works
-5. `doctrine/Vault Workflow.md` — the 3 verbs + 1 loop, S1–S10, 心法
+5. `doctrine/Vault Workflow.md` — the 3 verbs + 1 loop, S1–S11, 心法
 6. `doctrine/Vault Extension.md` — 改系统 / 改文档前读 §同步面（`doctrine/New Machine.md` 面向 owner 装配，不在 AI 载入序）
 7. `.agent/skills/vault-images/SKILL.md` — only when a note needs a figure or a hosted file (assembly, upload, embed line)
 
 Inline help: `python3 tools/vault.py help <topic>` for `retrieve` / `place` / `check` / `status` / `triage` / `rawindex` / `dag` / `links` / `links-candidates` / `index-candidates` / `random` / `suggest` / `rename` / `new` / `docs-check`.
+
+**Interpreters: `tools/py.sh`, never a bare `python3` assumption.** The system `python3` is often the one *without* pytest (and sometimes without `tomllib`), while the usable one is a venv, an activated conda/mamba env or a uv build. `tools/py.sh --show` prints the pick, its source and whether pytest imports; `tools/py.sh -m pytest -q` runs the suite; `tools/py.sh tools/vault.py …` runs a tool. Missing pytest is *not* a finding about the codebase — it is a resolver question (AGENTS rule 12).
 
 **Search first — `retrieve`, then `place`, before any `grep`/`glob`/`ls`.** "Does a note about X exist?" is a tool call: `retrieve X` searches the whole vault, ranked by the vault's own evidence, one why-line per hit. "Where does this note sit?" is `place NAME`. The vault is bilingual and the match is literal: query both the 中文 and the English form. Shell search is the fallback for what the tools do not load (`zzz_output/`, `template/`) — never the opening move: it returns volume without ranking and cannot report "no such note" in a way you can act on.
 
@@ -62,6 +64,15 @@ At capture time (S2): give 3 candidate links with a why-line each (`python3 tool
 ### Todo aging (B1)
 
 `triage` reports todo notes untouched longer than the stale window. Review, resolve, or archive into `a_sticker/todos/archived/` (exempt from the scan).
+
+### Long line Journal ↔ short line todo (D44)
+
+A `<Topic> Journal` (`library/Journals/`) is the long line, not a second state store: `## Outline` (the aim), `## Todos` (the todo notes hanging under it), `## Stage reports` (one section per stage, finished todos as appendix entries). No checkboxes, no status fields.
+
+1. `python3 tools/vault.py new "<Topic> Journal" --zone library` — dry-run, then `--apply`: lands in `library/Journals/<Topic> Journal.md` with the `template/journal-temp.md` scaffold (`## Outline` / `## Todos` / `## Stage reports`). A ` Journal` name outside `library/`, or a non-journal name inside `Journals/`, is 体裁错位 (triage).
+2. `## Todos` links one todo note per line (`- [[<Topic> Todo]]`). *Which* todos hang under a line is the owner's call — you offer candidates.
+3. A todo is finished when every box is checked → `check` reports it as 结项候选 (I10) → the owner writes `- [[<Topic> Todo]] — 一句话结项` into the current stage's appendix, moves the note to `a_sticker/todos/archived/` (owner sign-off), and deletes the `## Todos` line.
+4. The three I10 counts are the health line: 未挂长线 (todo with no long line) / 结项候选 (all boxes checked, still hanging) / 短线非 todo (`## Todos` links something that is not a todo note).
 
 ### Material extraction state (D21)
 
@@ -157,7 +168,7 @@ touch content.
 1. Read `doctrine/Vault Extension.md` §同步面 — the trigger → co-owner table. Pick your row *before* editing.
 2. Edit the code or doc.
 3. `python3 tools/vault.py docs-check --against HEAD` — report-level; lists every triggered row whose co-owners did not move. `--gate` exits 1 (use it before committing).
-4. `python3 tools/vault.py check` and `python3 -m pytest -q` — `tests/test_docs.py` holds the content checks that always gate (rule ids present and non-ghost, no id ranges, no threshold value copies, sync-map id parity, doctrine headers).
+4. `python3 tools/vault.py check` and `tools/py.sh -m pytest -q` — `tests/test_docs.py` holds the content checks that always gate (rule ids present and non-ghost, no id ranges, no threshold value copies, sync-map id parity, doctrine headers). `tools/py.sh --show` first if the interpreter is in doubt — never conclude "the suite cannot run" from a bare `python3`.
 5. New doctrine file → also register it in the four places named by row T11.
 
 ### Registering a repo-level skill (T14)

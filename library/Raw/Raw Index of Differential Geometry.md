@@ -3,7 +3,7 @@
 ## Core Concepts
 
 <!-- L0 2026-10-26: 钩子建卡登记 (D22) -->
-[[Arc Length Parametrization]]
+[[Arc Length Parametrierstation]]
 [[Curvature Formula]]
 [[Differential Geometry]]
 [[First Fundamental Form]]

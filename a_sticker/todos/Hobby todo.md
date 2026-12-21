@@ -1,5 +1,0 @@
-## Aim
-
-## Items
-
-- [ ] [[Animation Todo]]

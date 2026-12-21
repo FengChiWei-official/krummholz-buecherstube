@@ -65,6 +65,28 @@ def test_genre_name_outside_library_refuses(vault_with_templates, zone):
     assert (REPO / "library").exists()  # nothing written anywhere
 
 
+def test_journal_lands_in_the_library_journals_dir(vault_with_templates):
+    proc = run_vault(vault_with_templates, "new", "Math Journal", "--zone", "library")
+    assert proc.returncode == 0
+    assert "library/Journals/Math Journal.md" in proc.stdout
+    assert "template/journal-temp.md" in proc.stdout
+
+
+def test_journal_name_outside_library_refuses(vault_with_templates):
+    proc = run_vault(vault_with_templates, "new", "Math Journal", "--zone", "root")
+    assert proc.returncode == 1
+    assert "只能落在 library/Journals/" in proc.stdout
+
+
+def test_apply_writes_the_journal_scaffold(vault_with_templates):
+    proc = run_vault(vault_with_templates, "new", "Math Journal", "--zone", "library",
+                     "--apply")
+    assert proc.returncode == 0
+    text = (vault_with_templates / "library/Journals/Math Journal.md").read_text(
+        encoding="utf-8")
+    assert "## Outline" in text and "## Todos" in text and "## Stage reports" in text
+
+
 def test_material_requires_a_source(vault_with_templates):
     proc = run_vault(vault_with_templates, "new", "Some Paper", "--zone", "material")
     assert proc.returncode == 1

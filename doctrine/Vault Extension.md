@@ -1,6 +1,6 @@
 # Vault Extension
 
-> 版本：v10（2026-12-04）。
+> 版本：v11（2026-12-21）。
 > 同步组：本文件是同步面本身；新增 doctrine 文件按 T11。
 
 ## Definition
@@ -49,6 +49,8 @@
 ### 2. 改一个阈值 / 分区 / 体裁
 
 只改 `tools/vault.toml`。文档只准写键名（如 `todo_stale_days`），不准写数值——数值副本被 §自检 第 2 条拦。
+
+新增（不是改）一个体裁：`[genres]` + `[paths]` + `[templates]` + `config.genre()` + `cli.ZONES` / `_zone_target` / `_role_of` + triage 的体裁错位检查；文档按 T6，判据按 T2（新增体裁的话，规则这一侧通常是「新分区错位」+ 一条 report 级判据）。
 
 ### 3. 加一个子命令 / 旗标
 
@@ -109,11 +111,20 @@
 1. `__version__` 升到新版本。
 2. `tools/CHANGELOG.md`：把顶部 `## Unreleased` 段转成 `## v<版本>（日期）`（日期 `YYYY-MM-DD`，段首一句写明这一版是**加性**还是**破坏性**）。
 3. `doctrine/` 的 `版本：` 头**不动**——它不是工具版本；只有 doctrine 语义变化才动它（走 T9 + 新 D 号）。
-4. `python3 -m pytest -q` + `python3 tools/vault.py check` + `python3 tools/vault.py docs-check --gate` 全绿 → 提交 `release: v<版本>` → 打标签 `v<版本>`。**每个版本恰一个标签**；非版本标记（如 `v6-start`）用别的形制，别与版本号混。本仓库**不 push**，除非 owner 明确要求。
+4. `tools/py.sh -m pytest -q` + `python3 tools/vault.py check` + `python3 tools/vault.py docs-check --gate` 全绿 → 提交 `release: v<版本>` → 打标签 `v<版本>`。**每个版本恰一个标签**；非版本标记（如 `v6-start`）用别的形制，别与版本号混。本仓库**不 push**，除非 owner 明确要求。
 
 **未发版期间**：所有未发版的改动记在 `tools/CHANGELOG.md` 顶部的 `## Unreleased` 段（没有就新建），`__version__` 保持**上一个已发版**的号。这样 `__version__` 永远等于"最后已发版"，CHANGELOG 首个 `## v*` 段就是它。
 
 **机器门**（`tests/test_docs.py`，与上面每条一一对应）：`__version__` 的 SemVer 形状；CHANGELOG 首个 `## v*` 段的版本 == `__version__`；段头 `## vX.Y.Z (YYYY-MM-DD)` 的形制；各段版本递减；五份 doctrine 头版本一致。标签与 `git` 状态不进测试（CI checkout 可能没有标签）。
+
+### 9. 跑 Python / 加一个需要解释器的入口
+
+解释器解析**只在一处**：`tools/py.sh`（ladder：`$VAULT_PYTHON` → 仓库 `.venv`/`venv` → `$CONDA_PREFIX` → PATH 上的 `python3`/`python` → uv；候选必须能 `import tomllib`；缺 pytest 且装了 uv 时自动 `uv run --with pytest`；全都不行 exit 2 + 安装命令）。
+
+- 新文档、新流程、新 skill 里**不写 `python3 -m pytest`**，写 `tools/py.sh -m pytest -q`；工具入口写 `tools/py.sh tools/vault.py …`。硬写 `python3` 就是这台机器上「没有 pytest」的那条假结论的来源。
+- `tools/py.sh` 是**新增入口**：按 T12 同步 `README.md` §工具、`doctrine/Agent Contract.md` §1、SKILL、`tests/`；它读 `VAULT_PYTHON`，所以 `doctrine/New Machine.md` §环境变量 也要写。
+- 改阶梯的判定（例：加 conda env 扫描、改版本下限）只改这一个脚本 + `tests/test_py_sh.py`；`AGENTS.md` 硬规则 12 与 `Agent Contract` §1 是它的散文副本，语义变了要一起改（T9）。
+- 探针：`tools/vault.toml` 的 T12 `paths_added` 覆盖 `tools/*.sh`——所以新增 shell 入口和新增 `*.py` 一样会被 `docs-check` 拦住。
 
 ## 同步面
 
@@ -144,7 +155,7 @@
 | T9 | doctrine 任何语义变化 | `doctrine/Vault Design.md` §决策台账（新 D 号）；`a_sticker/or/记忆底座-首批卡片.md` 重新生成（该文件头部自带漂移规则） | manual |
 | T10 | 本机 / Obsidian / 插件设置 | `doctrine/New Machine.md` §仓库里有的 vs 每机各异的 | 环境变量集合（`.obsidian/` 部分 manual） |
 | T11 | 新增 doctrine 文件 | `AGENTS.md` §Source of truth；`README.md` §协作 + §Related Files；`doctrine/Vault Design.md` §区域；`.agent/skills/vault-ops/SKILL.md` §Load order；若新文件有自己的同步组，本表加一行 | 新增文件 |
-| T12 | 新增工具入口（`tools/` 的直接子文件） | `README.md` §工具；`doctrine/Agent Contract.md` §1；`.agent/skills/vault-ops/SKILL.md`（流程节）；`tests/`；若该入口需要每机装配（如 MCP 客户端注册），同时同步 `doctrine/New Machine.md` | 新增文件 |
+| T12 | 新增工具入口（`tools/` 的直接子文件：`*.py` / `*.sh`） | `README.md` §工具；`doctrine/Agent Contract.md` §1；`.agent/skills/vault-ops/SKILL.md`（流程节）；`tests/`；若该入口需要每机装配（如 MCP 客户端注册、解释器选择），同时同步 `doctrine/New Machine.md` | 新增文件（`*.py` / `*.sh`） |
 | T13 | 内容边界（P9 + AI 边界 + 就地修订 / 补全 / 重构权限） | `AGENTS.md` 硬规则 7；`doctrine/Vault Workflow.md` §AI 边界；`doctrine/Agent Contract.md` §3 + §4 + §5；`doctrine/Vault Design.md` §关键 doctrine + §决策台账；`.agent/skills/vault-ops/SKILL.md`；`a_sticker/or/记忆底座-首批卡片.md` | manual |
 | T14 | 新增仓库级 skill（`.agent/skills/<name>/SKILL.md`） | `README.md` §工具 一条入口；`.agent/skills/vault-ops/SKILL.md`（Load order 或流程节的指针）；需要每机装配 → `doctrine/New Machine.md`；脚本读环境变量 → 加进 T10 的 `env_files`（探针会盯键名是否出现在 New Machine） | 新增文件 |
 

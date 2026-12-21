@@ -58,7 +58,7 @@ $$
 ## **Related**
 
 - [[Metric Tensor]]
-- [[Arc Length Parametrization]]
+- [[Arc Length Parametrierstation]]
 - [[First Fundamental Form]]
 - [[Riemannian Manifold]]
 - [[Geodesics]] — curves that minimize $\int ds$

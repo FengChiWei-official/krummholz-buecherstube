@@ -4,7 +4,7 @@
 
 ## Items
 
-- [ ] [[Arc Length Parametrization]] — 补定义:几何对象与度量
+- [ ] [[Arc Length Parametrierstation]] — 补定义:几何对象与度量
 - [ ] [[Curvature Formula]] — 补定义:几何对象与度量
 - [ ] [[Differential Geometry]] — 补定义:几何对象与度量
 - [ ] [[First Fundamental Form]] — 补定义:几何对象与度量

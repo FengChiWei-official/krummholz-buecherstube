@@ -17,6 +17,7 @@ Fields:
 from __future__ import annotations
 
 import collections
+import re
 from collections import namedtuple
 from dataclasses import dataclass
 
@@ -292,6 +293,41 @@ def rule_i9(ctx: Context) -> list:
     return [f"未记录 source 的材料: {count}  (只报增量; 补真实出处后自然下降)"]
 
 
+def rule_i10(ctx: Context) -> list:
+    """I10: 短线 todo 挂在长线 Journal 下；全勾的 todo 是结项候选。"""
+    g = ctx.graph
+    journals_dir = ctx.cfg.under("journals")
+    todos_dir = ctx.cfg.todos_dir
+    todo_notes = {p for p in g.notes
+                  if p.parent == todos_dir and p.suffix == ".md"
+                  and p.stem != "Index of Todos"}
+    hanging = set()
+    for p in g.notes:
+        if p.parent != journals_dir or p.suffix != ".md":
+            continue
+        for link in parse.section_links(g.notes[p], "Todos"):
+            target = g.resolve(link.target)
+            if target is not None:
+                hanging.add(target)
+
+    def live(p):
+        text = g.notes[p]
+        checked = len(re.findall(r"^\s*-\s*\[x\]", text, re.M | re.I))
+        open_items = len(re.findall(r"^\s*-\s*\[\s\]", text, re.M))
+        return not (checked and not open_items)
+
+    unhung = sorted((p for p in todo_notes if live(p) and p not in hanging),
+                    key=lambda p: p.stem)
+    closed = sorted((p for p in todo_notes if not live(p) and p in hanging),
+                    key=lambda p: p.stem)
+    foreign = sorted((p for p in hanging if p not in todo_notes), key=lambda p: p.stem)
+    lines = [f"未挂长线: {len(unhung)} | 结项候选: {len(closed)} | 短线非 todo: {len(foreign)}"]
+    lines += [f"未挂长线: {p.stem}" for p in unhung[:8]]
+    lines += [f"结项候选: {p.stem} (全部勾完, 该进阶段报告)" for p in closed[:8]]
+    lines += [f"短线非 todo: {p.stem}" for p in foreign[:8]]
+    return lines
+
+
 RULES = [
     Rule("G1", "hard", "G1 root drained (hard gate)", rule_g1),
     Rule("G2", "hard", "G2 archives/material/ has real source (hard gate)", rule_g2),
@@ -317,5 +353,7 @@ RULES = [
     Rule("I8", "report", "I8 挂点覆盖率 (report: 学习机制, 只报增量)", rule_i8,
          short="I8 挂点覆盖率"),
     Rule("I9", "report", "I9 未记录 source 的材料 (report: 只报增量)", rule_i9),
+    Rule("I10", "report", "I10 短线 todo 挂长线 Journal (report: 长短线分工)", rule_i10,
+         short="I10 短线 todo 挂在长线 Journal 的 ## Todos 下"),
     Rule("D21", "report", None, rule_material, short="材料 出链=已拆 (D21)"),
 ]
