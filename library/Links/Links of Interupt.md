@@ -15,4 +15,4 @@ aliases:
 ---
 ## **Related**
 
-[[Links of the Datapath]]
+[[Inner Links of the Datapath]]

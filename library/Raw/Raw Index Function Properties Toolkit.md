@@ -15,9 +15,9 @@
 > 这些都是函数的性质？
 > 所以顶多是实分析领域的性质
 
-[[Function]]::[[Properties of Functions]]
+[[Function]] :: Properties of Functions
 
-有界性 [[Boundedness]]
+有界性：
 提供了一个不等式，很粗糙
 是[[Integrability]]的基础
 有界性是数列极限的存在性充分判据的一部分
@@ -25,7 +25,7 @@
 证明特点，不怕[[Absolute Function]], 拥抱它
 一般用不等式，或者性态分析法，特别注意单调性是性态分析法中的重点
 
-单调性 [[Monotonicity]]
+单调性：
 是[[Bijective Map]]的基础，换元法要求反函数，反函数要求单调
 性态分析归根到底是限定区间按分段单调函数分析。
 单调性的性质不等式还是很好看的

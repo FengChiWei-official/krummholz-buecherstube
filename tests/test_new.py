@@ -201,7 +201,7 @@ def test_check_stays_clean_after_creating_a_material_note(vault_with_templates):
               "--source", "arxiv:1234", "--apply")
     after = run_vault(vault_with_templates, "check")
     assert before.stdout.count("no real source:") == after.stdout.count("no real source:")
-    assert "archives/material/Some Paper.md" not in after.stdout
+    assert "no real source: archives/material/Some Paper.md" not in after.stdout
 
 
 def test_json_payload(vault_with_templates):

@@ -30,7 +30,7 @@ A pointer table of means. The body — solving taste, route order, and the techn
 
 ### Functions defined by integrals
 
-[[L'Hospital Rule]] + [[Taylor Series]]
+L'Hospital Rule + Taylor Series
 
 ## Key Methods
 

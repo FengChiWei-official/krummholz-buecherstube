@@ -1,5 +1,5 @@
 ---
-source: 未记录（2026-10-30 补齐）
+source: 《Yes Minister》S1E2「The Official Visit」（听力与词汇笔记）
 ---
 
 ## Text

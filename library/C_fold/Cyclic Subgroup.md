@@ -17,4 +17,4 @@ $$
 $\mathbf{A^{\prime}}$ is a [[Cyclic Subgroup]],
 
 ## View
-[[Links of Cyclic Subgroup or Group]]
+[[Inner Links of Cyclic Subgroup or Group]]

@@ -10,6 +10,7 @@ aliases:
 
 - [[Index of Knowledge]]
 - [[Index of Todos]]
+- [[Index of Journals]]
 - [[Index of Hobbies]]
 - [[Index of Key Words]]
 

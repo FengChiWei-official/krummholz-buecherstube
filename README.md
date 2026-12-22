@@ -24,7 +24,7 @@ Modified Zettelkasten，按**状态**组织，不按主题树。两棵树 + 原�
 ## 区域
 
 - `library/<A–Z>_fold/` — Node（默认体裁，按首字母分片；数字头与 CJK 各有自己的 fold，名字见 `tools/vault.toml [zones]`）。
-- `library/Links/` — `Links of*`：单概念多角度，横跨 ≥2 个 Index 区域。理解的产物。
+- `library/Links/` — 两种 Links 卡：`Links of*`（跨领域，横跨 ≥2 个 Index 区域）与 `Inner Links of*`（领域内部，落在 1 个区域内）。理解的产物。
 - `library/Journals/` — `<Topic> Journal`：长线（`## Outline` / `## Todos` / `## Stage reports`）。无勾选、无状态字段。
 - `archives/material/` — 外部材料。`source:` 必填（硬门）。拆过判据 = 有指向所拆 Node 的出链。
 - `archives/work/` — 我的档案：AI 报告、调研、决策材料。
@@ -40,7 +40,7 @@ Root = 入口队列（Obsidian 默认落点）：新捕获落在那里，triage 
 
 - `tools/py.sh` — **本机的 Python**：`--show` 打印解析到的解释器与来源（`$VAULT_PYTHON` → `.venv` → `$CONDA_PREFIX` → PATH → uv），`tools/py.sh -m pytest -q` 跑测试（缺 pytest 时自动 `uv run --with pytest`），`tools/py.sh tools/vault.py check` 跑工具。别假定 `python3` 就是能用那个。解析不出 exit 2 + 安装命令，不猜。
 - `python3 tools/vault.py status` — 会话入口：git + 检查摘要 + 整理债 + **节律行（上次整理/聚簇/问箱/产出）** + 编号选项（每条带可复制命令）。任何会话先跑它。
-- `python3 tools/vault.py check` — 两级判据：**硬门 G1/G2/G3**（root 排空 / material 出处 / 新增悬空 wikilink）exit 1 阻断；**报告级**（I1a 未登记 / I1b 重复登记边 / I1c Raw Index 环 / I2 Links 跨域 / I3 出链 / I4 绑定邻居 / I5 Mapping / I6 实例化 / I7 时间轴 / I8 挂点覆盖率 / I9 未记录 source / I10 短线未挂长线 / 结项候选 / D21 未拆材料）给增量。提交前跑。
+- `python3 tools/vault.py check` — 两级判据：**硬门 G1/G2/G3**（root 排空 / material 出处 / 新增悬空 wikilink）exit 1 阻断；**报告级**（I1a 未登记 / I1b 重复登记边 / I1c Raw Index 环 / I2 Links 跨域 / I2b Inner Links 区域内 / I3 出链 / I9 未记录 source / I10 短线未挂长线 / 结项候选 / D21 未拆材料）给增量。提交前跑。
 - `python3 tools/vault.py docs-check [--against REV] [--gate]` — 文档同步面：按 `tools/vault.toml [docs_sync]`（＝ [[Vault Extension]] §同步面）diff 工作区，报出「碰了触发文件却没连带改」的连带文件。默认报告级，`--gate` exit 1。
 - `python3 tools/vault.py triage` — 整理债：root 积压、todo 老化、疑似半成品（时间窗 + 零出链 + 零挂钩）、unhooked、体裁错位、dead todo——每个阈值只定义在 `tools/vault.toml`。
 - `python3 tools/vault.py rawindex [--clusters|--check|--sync [--apply]]` — 主干作业：归队提议 L0 / 簇 L1–L3（含绑定证据）/ 规则注册表 / 同步主干根成员（默认 dry-run）。
@@ -59,7 +59,7 @@ Root = 入口队列（Obsidian 默认落点）：新捕获落在那里，triage 
 
 ## 协作
 
-场景协议（S1–S11）与 AI 边界见 [[Vault Workflow]]；AI 接手契约见 [[Agent Contract]]；系统原理见 [[Vault Design]]。维护者手册（怎么改系统、改一处要同步哪几处）见 [[Vault Extension]]；新设备复现见 [[New Machine]]。
+场景协议（S1–S11）与 AI 边界见 [[Vault Workflow]]；AI 接手契约见 [[Agent Contract]]；系统原理见 [[Vault Design]]。维护者手册（怎么改系统、改一处要同步哪几处）见 [[Vault Extension]]；新设备复现见 [[New Machine]]。形式规范见 [[Formal Model]]。
 
 ## Related Files
 
@@ -68,5 +68,6 @@ Root = 入口队列（Obsidian 默认落点）：新捕获落在那里，triage 
 - [Agent Contract](doctrine/Agent%20Contract.md)
 - [Vault Extension](doctrine/Vault%20Extension.md)
 - [New Machine](doctrine/New%20Machine.md)
+- [Formal Model](doctrine/Formal%20Model.md)
 - [Index of Todos](a_sticker/todos/Index%20of%20Todos.md)
 - [Index of Knowledge](library/Index/Index%20of%20Knowledge.md)

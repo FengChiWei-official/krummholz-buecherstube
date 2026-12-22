@@ -1,5 +1,5 @@
 ---
-source: 未记录（2026-10-30 补齐）
+source: Kaggle 竞赛 Image2Biomass 学习指南（AI 起草；参考链接见正文）
 ---
 
 # Study Guide — Image2Biomass (Swin + DINOv2 + XGBoost)

@@ -163,10 +163,11 @@ class Graph:
         return nbr
 
     def binding_neighbors(self) -> dict:
-        """Undirected adjacency with doctrine and Raw Index notes removed (I4).
+        """Undirected adjacency with doctrine and Raw Index notes removed.
 
-        Binding evidence is Node↔Node: a Raw Index or a doctrine note may not
-        vote on, or count towards, another note's neighborhood.
+        A definition, not a judgement (there is nothing to violate here): binding
+        evidence is Node↔Node, so a Raw Index or a doctrine note may not vote on,
+        or count towards, another note's neighborhood.
         """
         excluded = set(self.doctrine) | set(self.raws)
         nbr: dict = collections.defaultdict(set)

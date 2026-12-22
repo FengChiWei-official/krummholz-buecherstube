@@ -28,7 +28,7 @@ aliases:
 ## 链表
 
 [[Linked List]]
-[[Links of the Implement of List]]
+[[Inner Links of the Implement of List]]
 [[Template of Linked List]]
 [[Template of Linked List Reverse]]
 [[Interleaving Merge]]

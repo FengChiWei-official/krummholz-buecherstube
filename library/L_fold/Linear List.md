@@ -15,4 +15,4 @@ Sequential version: [[library/S_fold/Sequential List]]
 Linked version: [[Linked List]]
 
 ### Views 
-[[Links of How to Choose the Implementation of Linear List]]
+[[Inner Links of How to Choose the Implementation of Linear List]]

@@ -56,7 +56,7 @@
 
 ## 卡片
 
-[[Links of How to Choose the Implementation of Linear List]] — 顺序 / 链式 / 静态链表在四种操作下的取舍。
+[[Inner Links of How to Choose the Implementation of Linear List]] — 顺序 / 链式 / 静态链表在四种操作下的取舍。
 
 ## Related
 

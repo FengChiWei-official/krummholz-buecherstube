@@ -60,4 +60,4 @@ A width constraint does not follow from "the machine is 64-bit"; it follows from
 [[Program Counter]] — where address width becomes tangible.
 [[Two's Complement]] — what a fixed width does to arithmetic.
 [[Arithmetic Logic Unit]] — the unit whose width is the machine word size.
-[[Links of Data Representation in Computer]] — the readings a bit pattern can be given.
+[[Inner Links of Data Representation in Computer]] — the readings a bit pattern can be given.

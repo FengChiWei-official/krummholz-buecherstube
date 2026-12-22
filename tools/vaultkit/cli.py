@@ -941,7 +941,7 @@ def cmd_rawindex(cfg: Config, g: model.Graph, args) -> int:
     """Trunk operations: queue + L0 proposals; --clusters / --check / --sync."""
     out, reg = g.out, g.reg
     nodes, raws = g.nodes, g.raws
-    nbr = g.binding_neighbors()          # I4: doctrine/Raw are not binding neighbors
+    nbr = g.binding_neighbors()          # binding evidence: doctrine/Raw are excluded
 
     registered = [n for n in nodes if reg[n]]
     queue = [n for n in nodes if not reg[n]]
@@ -1190,7 +1190,8 @@ def collect_triage(cfg: Config, g: model.Graph) -> dict:
             continue
         gname = cfg.genre(p.stem)
         home = {"raw": cfg.zones["raw"], "index": cfg.zones["index"],
-                "links": cfg.zones["links"], "journal": cfg.zones["journal"]}.get(gname)
+                "links": cfg.zones["links"], "links_inner": cfg.zones["links"],
+                "journal": cfg.zones["journal"]}.get(gname)
         sub = p.relative_to(cfg.root).parts[1]
         if home and sub != home:
             findings["genre"].append(f"体裁错位: {rel} ({gname} 应在 {cfg.paths['library']}/{home}/)")
@@ -1806,9 +1807,11 @@ def _zone_target(cfg: Config, zone: str, genre: str, name: str):
     """(directory, template key) for a zone plus the name's genre."""
     if zone == "library":
         home = {"raw": cfg.zones["raw"], "index": cfg.zones["index"],
-                "links": cfg.zones["links"], "journal": cfg.zones["journal"]}
+                "links": cfg.zones["links"], "links_inner": cfg.zones["links"],
+                "journal": cfg.zones["journal"]}
         sub = home.get(genre) or _fold_for(cfg, name)
-        return f"{cfg.paths['library']}/{sub}", (genre if genre in home else "node")
+        key = "links" if genre == "links_inner" else genre
+        return f"{cfg.paths['library']}/{sub}", (key if genre in home else "node")
     if zone == "material":
         return cfg.paths["archives_material"], "material"
     if zone == "work":
@@ -2293,7 +2296,7 @@ counts inline.""",
                neighbors), L3 isolated points. Group clusters into coarse Raw
                Indexes — never one Raw Index per cluster (D10-P3).
   --check      the report-level rules again, from the same registry `check` uses
-               (I1a/I1b/I1c, I2, I3, I5, I6, I7, I8, I9, D21).
+               (I1a/I1b/I1c, I2/I2b, I3, I9, D21).
   --sync       dry-run: prints the intended `## Core Concepts` member list of
                `Raw Index of Everything`. Add --apply to write (L13 write safety).
   --top        L0 proposals to show (default rawindex_top in tools/vault.toml).
@@ -2313,14 +2316,19 @@ The trunk is `Raw Index -> Node` registration edges:
 Registration edges are structural: AI may append them directly (D22).
 `Node <-> Node` and `Index -> Node` links change meaning and need owner approval.
 See doctrine/Vault Design.md ("登记是边，不是父").""",
-    "links": """links — Links notes
+    "links": """links — Links notes (two kinds)
 
-`library/Links/Links of X.md` is where a cross-cutting insight becomes a card.
-  - a Links note must span >= 2 Index areas; same-area is a violation, no-area is
-    a hint (I2, report-level);
+`library/Links/Links of X.md` is a **cross-area** card: one concept seen from
+several areas. `library/Links/Inner Links of X.md` is an **inner** card: one
+concept seen from several angles inside a single Index area.
+  - cross-area card must span >= 2 Index areas; same-area is a violation, no-area
+    is a hint (I2, report-level);
+  - inner card must stay inside exactly 1 Index area; crossing is a violation,
+    no-area is a hint (I2b, report-level);
+  - both are genres: name prefix `Links ` / `Inner Links ` decides the zone, not
+    the path;
   - Links notes are the natural output of 问箱 (S9): a random note plus its
-    backlinks, then the link you actually found;
-  - `Links of X` is a genre: name prefix `Links ` decides the zone, not the path.
+    backlinks, then the link you actually found.
 
     python3 tools/vault.py random --scope library   # 问箱 material
     python3 tools/vault.py suggest "Group"          # 3 candidate links + why""",
@@ -2337,7 +2345,7 @@ Signal only — the tool never writes a note.""",
     python3 tools/vault.py suggest NAME [--n 3] [--json]
 
 Ranks other notes by evidence and prints one why-line each:
-  - shared binding neighbors (doctrine and Raw Index notes excluded, I4),
+  - shared binding neighbors (doctrine and Raw Index notes excluded),
   - then same registration edge, then same Index area.
 Notes already linked (either direction) are skipped. Unknown name: exit 1.
 Signal only — the owner picks, the tool never writes a link.""",

@@ -16,6 +16,7 @@ raw_prefix = "Raw Index"
 index_prefix = "Index of"
 index_suffix = "-MOC"
 links_prefix = "Links "
+inner_links_prefix = "Inner Links"
 journal_suffix = " Journal"
 
 [thresholds]

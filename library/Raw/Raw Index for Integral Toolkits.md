@@ -25,7 +25,7 @@ Integration by Parts
 
 [[Reflection Property of Definite Integrals]] -> [[Wallis Formula]]
 
-> [[Trigonometric Functions]]:  [[Reflection Property of Definite Integrals|the property]] creates structure $f(a+b-x)$.
+> [[Trigonometric Functions]]: the property creates structure $f(a+b-x)$.
 > And [[Trigonometric Reduction Formulas]] converts $f(a+b-x) \to f(x)$.
 
 

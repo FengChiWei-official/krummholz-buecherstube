@@ -10,7 +10,7 @@ Differentiation and integration exchange parity — [[Links of Parity in Transfo
 
 ### Monotonicity
 
-The sign of the derivative defines monotonicity — [[Links of Monotonicity in Transformations]]
+The sign of the derivative defines monotonicity — [[Inner Links of Monotonicity in Transformations]]
 
 ### Periodicity
 

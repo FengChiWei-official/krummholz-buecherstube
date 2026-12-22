@@ -1,5 +1,5 @@
 ---
-source: 未记录（2026-10-30 补齐）
+source: 《Yes Minister》S1E1「Open Government」（听力与词汇笔记）
 ---
 
 

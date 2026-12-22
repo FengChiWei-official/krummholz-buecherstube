@@ -1,6 +1,6 @@
 # New Machine
 
-> 版本：v11（2026-12-21）。
+> 版本：v15（2026-12-22）。
 > 同步组：本机状态变化时同步 `doctrine/Vault Extension.md` §同步面 T10。
 
 ## Definition

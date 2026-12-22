@@ -1,7 +1,7 @@
 ---
 aliases:
   - Make Hyprland Notification Properly Work
-source: 未记录（2026-10-30 补齐）
+source: 本地草稿（本机排障记录，无外部链接）
 ---
 
 ## Symptom

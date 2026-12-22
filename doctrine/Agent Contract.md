@@ -1,6 +1,6 @@
 # Agent Contract
 
-> 版本：v11（2026-12-21）。
+> 版本：v15（2026-12-22）。
 > 同步组：本文件是 [[Vault Extension]] §同步面 T2（判据清单）/ T3（硬门）/ T5（命令与退出码）/ T13（内容边界）的连带文件；语义变化按 T9。
 
 Self-contained handover contract for an AI (or a new human) with **zero history**.
@@ -138,7 +138,7 @@ status fields — a second state store is still forbidden.
 
 | command | expected |
 |---|---|
-| `python3 tools/vault.py check` | hard gates (G1 root drained / G2 material `source:` / G3 NEW unresolved wikilinks) green → exit 0; report-level I1a/I1b/I1c, I2, I3, I4, I5, I6, I7, I8, I9, I10, D21 lines carry counts that should trend down, never block |
+| `python3 tools/vault.py check` | hard gates (G1 root drained / G2 material `source:` / G3 NEW unresolved wikilinks) green → exit 0; report-level I1a/I1b/I1c, I2, I2b, I3, I9, I10, D21 lines carry counts that should trend down, never block |
 | `python3 tools/vault.py triage` | 6 category counts; every line is a *prompt*, not a verdict |
 | `python3 tools/vault.py status` | rhythm line, git state, check summary, trunk counts, numbered moves |
 | `python3 tools/vault.py rawindex --check` | the same rule registry as `check`, trunk-facing |

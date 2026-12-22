@@ -45,4 +45,4 @@
 ---
 ## **Related**
 
-[[Raw Index of Tricks in Math]]: belongs to.
+Raw Index of Tricks in Math: belongs to.

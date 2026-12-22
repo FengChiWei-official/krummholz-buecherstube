@@ -13,6 +13,6 @@ It died with the pipeline: once the datapath was cut into stages, the unit that 
 ---
 ## **Related**
 
-[[Links of Periods in the Computer]]: where this unit is compared with the two around it.
+[[Inner Links of Periods in the Computer]]: where this unit is compared with the two around it.
 [[Instruction Cycle]]: one level up — a sequence of machine cycles.
 [[Clock Beat]]: the beat inside a machine cycle; dead with it.

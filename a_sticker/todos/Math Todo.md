@@ -7,7 +7,7 @@
 - [x] 求导 [[Table of Integrals]]
 - [ ] [[Manifold learning]]
 - [ ] [[Raw Index of Tricks in Math]]
-- [x] [[Links of Formula Sheet]]
+- [x] [[Inner Links of Formula Sheet]]
 - [x] [[Links of Function Properties]]
 - [ ] [[Raw Index Function Structure Toolkit]]
 - [x] [[Index of Math]]

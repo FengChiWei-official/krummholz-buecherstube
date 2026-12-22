@@ -16,4 +16,4 @@
 ---
 ## **Related**
 
-[[Raw Index of Tricks in Math]] Belongs to.
+Raw Index of Tricks in Math Belongs to.

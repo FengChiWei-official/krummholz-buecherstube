@@ -9,4 +9,4 @@ aliases:
 ---
 ## **Related**
 
-[[Links of Monotonicity in Transformations]]
+[[Inner Links of Monotonicity in Transformations]]

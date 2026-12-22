@@ -105,6 +105,8 @@ class Config:
             return "raw"
         if stem.startswith(g["index_prefix"]) or stem.endswith(g["index_suffix"]):
             return "index"
+        if stem.startswith(g["inner_links_prefix"]):
+            return "links_inner"
         if stem.startswith(g["links_prefix"]):
             return "links"
         # Suffix genre last: 'Index of Foo Journal' stays an Index.

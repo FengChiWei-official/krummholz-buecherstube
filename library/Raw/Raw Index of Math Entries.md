@@ -5,4 +5,4 @@
 ---
 ## **Related**
 
-[[Raw Index of Tricks in Math]]
+Raw Index of Tricks in Math

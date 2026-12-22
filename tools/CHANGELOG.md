@@ -51,6 +51,57 @@ and the T10 env probe extended to the image skill's script.
   pins the number.
 - `doctrine/New Machine.md` enumerates every `R2_*` key.
 
+Additive: the system written down as state + invariants + operations, with the
+judgement table as a **checked view** rather than a second rulebook (ledger
+**D45**, doctrine set **v12**).
+
+- `Rule` gains a `statement` field (default `None`): the id / tier / formal
+  statement of all 16 rules live once, in `RULES`. `check` and
+  `rawindex --check` do not render it.
+- `doctrine/Formal Model.md`: state symbols, the judgement table (cell for cell
+  equal to `RULES`), the tool gates by id only, per-command pre/post conditions,
+  the cold-start contract, and the guarantee boundary with the change protocol.
+- `tests/test_spec.py`: one clean-output contract per rule plus one minimal
+  violating witness per non-definitional rule; id / tier / statement /
+  implementation columns compared for equality; `P` rows compared with the
+  handbook; every machine gate it names must exist; two negative controls prove
+  the alignment gate and the witnesses redden on drift.
+- `tests/test_coldstart.py`: the load path, documented subcommands, `--zone`
+  values, `help` topics and repo paths are real; `status` / `check` / `triage` /
+  `docs-check` behave as documented on a copy without git and on a fresh clone;
+  the `status --json` payload keeps its fields and its three exit codes.
+- `tests/test_docs.py` covers the new doctrine file; the doctrine set moves to
+  one shared **v12** head.
+
+Removal: **I8 挂点覆盖率 is gone** (ledger **D46**). The owner's Index practice
+decides what an Index carries; `## 地图` was an opt-in marker nothing asked for,
+so no rule reads it any more.
+
+- `rules.py`: `rule_i8` and its `Rule("I8")` removed; `subject_indexes` now opts
+  an Index in only on `## 时间轴`, so an Index carrying just a map table is no
+  longer counted as a 学科 Index. **I7** (`## 时间轴` ≥2 rows) is unchanged and
+  still applies only to the notes that already started that section.
+- `check` prints one heading fewer and `## 地图` tables become ordinary content
+  (the three Index notes keep theirs untouched).
+- T2 surface synced: README, AGENTS, Agent Contract §6, Vault Design §判据两级制,
+  `help rawindex`, the memory-base card, tests. Doctrine set **v13**.
+
+Removal: **the 时间轴 rule is gone too** (ledger **D47**). It was ③ 引入时间 from
+the P6 "learning mechanisms" set, written down only as one row of
+`a_sticker/or/vault-overhaul-plan.md` §4.2 and never absorbed into doctrine — so
+the owner's Index practice, not a code invariant, decides whether an Index
+carries a generational table.
+
+- `rules.py`: `rule_i7` and its registry entry removed; `subject_indexes` (whose
+  only caller it was) is gone, so nothing enumerates "学科 Index" any more.
+  `## 地图` and `## 时间轴` on an Index are plain content: no count, no finding.
+- `check` renders 13 headings (14 rules; `D21` has no heading). The two Index
+  notes keep their tables untouched.
+- I5 (`## Mapping`) and I6 (`## 实例化`) stay: they fire only on notes that
+  already carry the section, and they say nothing about Index shape.
+- Doctrine set **v14**. Not a hard gate, not a subcommand: report-level surface
+  only, so this is not a MAJOR tool bump.
+
 ## v6.3.0 (2026-11-01)
 
 Additive: one new docs-sync row (**T13**), a doctrine-set bump to **v8**, and the

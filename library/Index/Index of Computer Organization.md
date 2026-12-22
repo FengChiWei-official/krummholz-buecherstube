@@ -55,5 +55,5 @@
 [[Links of Registers]] — 每个寄存器被谁钉死：指令的隐式操作数与 ABI。
 [[Links of Word Size & Register Bit Width]] — 字长、位宽、地址宽为何是三件事。
 [[Links of ALU]] — ALU 的代数结构：商群与截面。
-[[Links of Data Representation in Computer]] — 一台机器上共有几种读法。
-[[Links of IEEE754]] — IEEE754 的边界情形。
+[[Inner Links of Data Representation in Computer]] — 一台机器上共有几种读法。
+[[Inner Links of IEEE754]] — IEEE754 的边界情形。

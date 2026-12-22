@@ -78,4 +78,4 @@ $n=8$, $M=256$:
 - [[Additive Group of Integers]]: the integer lift is where the equation with $c_{out}$ lives.
 - [[Group]]: the algebraic setting.
 - [[Links of Additive Group of Integer]]: the integer-layer perspective.
-- [[Links of Quotient Groups of Additive Group]]: the quotient-layer perspective.
+- [[Inner Links of Quotient Groups of Additive Group]]: the quotient-layer perspective.

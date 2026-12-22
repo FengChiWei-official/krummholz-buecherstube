@@ -7,7 +7,7 @@
 	- Every element `a` of Group `G` has an [[Inverse]].
 
 ## Its View
-[[Links of Group]]
+[[Inner Links of Group]]
 ## Common 
 - [[Additive Group of Integers]]
 

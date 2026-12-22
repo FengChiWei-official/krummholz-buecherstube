@@ -27,6 +27,7 @@ COMPLETE = (
 )
 RULE_DOCS = COMPLETE + (
     REPO / "doctrine/Vault Extension.md",
+    REPO / "doctrine/Formal Model.md",
     REPO / "tools/vaultkit/cli.py",
 )
 DOCTRINE = tuple(sorted((REPO / "doctrine").glob("*.md")))

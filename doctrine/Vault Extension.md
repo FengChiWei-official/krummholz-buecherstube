@@ -1,6 +1,6 @@
 # Vault Extension
 
-> 版本：v11（2026-12-21）。
+> 版本：v15（2026-12-22）。
 > 同步组：本文件是同步面本身；新增 doctrine 文件按 T11。
 
 ## Definition
@@ -94,7 +94,7 @@
 | 版本 | 信源 | 含义 |
 |---|---|---|
 | 工具版本 | `tools/vaultkit/__init__.py` 的 `__version__`（`status --json` / `check --json` 直接读它） | 形如 `X.Y.Z`，无前导零（SemVer §2）；本仓库的公开 API 的版本 |
-| doctrine 集版本 | 每份 `doctrine/*.md` 头部的 `> 版本：vN（日期）。` | 五份头**必须一致**；只在 doctrine 语义变化时动（走 T9 + 新 D 号）；与工具版本号**不必相等** |
+| doctrine 集版本 | 每份 `doctrine/*.md` 头部的 `> 版本：vN（日期）。` | 六份头**必须一致**；只在 doctrine 语义变化时动（走 T9 + 新 D 号）；与工具版本号**不必相等** |
 
 **公开 API**（升位判据的对象，SemVer §1 要求先声明）：`vault.py` 的子命令名与旗标、退出码（P5）、`--json` 载荷的字段、`tools/vault.toml` 的键名（P3）。**输出措辞**不在其中——它由测试钉住（P8），对 owner 不构成破坏。
 
@@ -115,7 +115,7 @@
 
 **未发版期间**：所有未发版的改动记在 `tools/CHANGELOG.md` 顶部的 `## Unreleased` 段（没有就新建），`__version__` 保持**上一个已发版**的号。这样 `__version__` 永远等于"最后已发版"，CHANGELOG 首个 `## v*` 段就是它。
 
-**机器门**（`tests/test_docs.py`，与上面每条一一对应）：`__version__` 的 SemVer 形状；CHANGELOG 首个 `## v*` 段的版本 == `__version__`；段头 `## vX.Y.Z (YYYY-MM-DD)` 的形制；各段版本递减；五份 doctrine 头版本一致。标签与 `git` 状态不进测试（CI checkout 可能没有标签）。
+**机器门**（`tests/test_docs.py`，与上面每条一一对应）：`__version__` 的 SemVer 形状；CHANGELOG 首个 `## v*` 段的版本 == `__version__`；段头 `## vX.Y.Z (YYYY-MM-DD)` 的形制；各段版本递减；六份 doctrine 头版本一致。标签与 `git` 状态不进测试（CI checkout 可能没有标签）。
 
 ### 9. 跑 Python / 加一个需要解释器的入口
 

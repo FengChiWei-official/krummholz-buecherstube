@@ -12,7 +12,7 @@ Composition $f \circ g$ is a binary operator: it merges the properties of two fu
 ### Monotonicity — multiplication homomorphism on $\{+1,-1\}$
 
 - 在复合中，单调递增，单调递减，有类似 $\{-1, 1\},*$ 的规律。
-- Detail: [[Links of Monotonicity in Transformations]]
+- Detail: [[Inner Links of Monotonicity in Transformations]]
 
 ### Periodicity — the inner function decides
 

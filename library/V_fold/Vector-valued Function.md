@@ -7,7 +7,7 @@ aliases:
 $f : \mathbb{R} \to \mathbb{R}^n, n\in \mathbb{N}^+$ 
 
 ## View
-[[Links of Vector-valued Function]]
+[[Inner Links of Vector-valued Function]]
 
 ---
 ## **Related**

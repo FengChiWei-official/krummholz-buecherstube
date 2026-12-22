@@ -3,7 +3,7 @@
 # unresolved links. Add a name here when the hook is intentional and the note
 # does not exist yet. Remove the line once the note is created. `#` = comment.
 
-# 概率 Links 卡的概念卡钩子（存量，check 在 HEAD 已红）
+# 概率 Links 卡的概念卡钩子（20 个，2026-12-22 已核对全部仍不存在；拆完随删）
 confidence interval
 hypothesis test
 joint distribution of the sample

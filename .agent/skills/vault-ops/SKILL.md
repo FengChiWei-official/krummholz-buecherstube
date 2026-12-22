@@ -18,6 +18,7 @@ Read in this order before acting:
 5. `doctrine/Vault Workflow.md` — the 3 verbs + 1 loop, S1–S11, 心法
 6. `doctrine/Vault Extension.md` — 改系统 / 改文档前读 §同步面（`doctrine/New Machine.md` 面向 owner 装配，不在 AI 载入序）
 7. `.agent/skills/vault-images/SKILL.md` — only when a note needs a figure or a hosted file (assembly, upload, embed line)
+8. `doctrine/Formal Model.md` — read only when changing a rule or auditing the spec; its tables are a checked view of rules.RULES (tests/test_spec.py).
 
 Inline help: `python3 tools/vault.py help <topic>` for `retrieve` / `place` / `check` / `status` / `triage` / `rawindex` / `dag` / `links` / `links-candidates` / `index-candidates` / `random` / `suggest` / `rename` / `new` / `docs-check`.
 
@@ -80,12 +81,14 @@ A `<Topic> Journal` (`library/Journals/`) is the long line, not a second state s
 
 ### Building a Links card
 
-A Links card is one concept seen from several angles and **must cross ≥2 Index areas** (`Links of*` → `library/Links/`, genre by name).
+A Links card is one concept seen from several angles. There are two kinds, both genres by name, both living in `library/Links/`:
+  - **cross-area** `Links of*` — **must cross ≥2 Index areas** (I2);
+  - **inner** `Inner Links of*` — **must stay inside exactly one Index area** (I2b).
 
 1. `python3 tools/vault.py links-candidates "<topic>"` — seeds are notes whose name or alias contains the topic; members come grouped by Index area, each with its evidence (名字含 / 链到种子 / 同登记 / 同区域 / 共同邻居, the counterparts named). Structural notes (Raw Index / Index / Links / doctrine) are mediators, not members, and are excluded with a count.
-2. If it reports fewer than 2 areas, the card is not a Links card yet — add members from the missing side first.
+2. If it reports fewer than 2 areas, the card is not a cross-area Links card yet — add members from the missing side first, or name it `Inner Links of X` and keep it inside one area.
 3. Owner writes the card name and the commonality sentence (D16); the sentence must rest on the evidence printed in step 1.
-4. Create it: `python3 tools/vault.py new "Links of X and Y" --zone library`, then fill it from the member list. `Node↔Node` links inside the card change meaning → owner approval (Agent Contract §4).
+4. Create it: `python3 tools/vault.py new "Links of X and Y" --zone library` (or `"Inner Links of X"` for the inner kind), then fill it from the member list. `Node↔Node` links inside the card change meaning → owner approval (Agent Contract §4).
 
 ### Building an Index (from a Raw Index and its Links)
 

@@ -7,7 +7,7 @@ By operator family: [[Links of Function Properties under Operators]]
 ## Cases
 ### [[Monotonicity]]
 
-[[Links of Monotonicity in Transformations]]
+[[Inner Links of Monotonicity in Transformations]]
 
 ### [[Parity]]
 

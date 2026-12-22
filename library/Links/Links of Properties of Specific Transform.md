@@ -10,7 +10,7 @@ One function rewritten by a unary operator — no second function joins. Each re
 
 ### Monotonicity
 
-[[Links of Monotonicity in Transformations]] — $-f$, $f(-x)$, $1/f$, $|f|$ ([[Absolute Function]]), $\ln f$, $e^{f(x)}$
+[[Inner Links of Monotonicity in Transformations]] — $-f$, $f(-x)$, $1/f$, $|f|$ ([[Absolute Function]]), $\ln f$, $e^{f(x)}$
 
 ### Periodicity
 
