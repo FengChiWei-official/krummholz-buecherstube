@@ -10,21 +10,21 @@ aliases:
 
 Miletus ⊂ Ionia ⊂ Asia Minor ⊂ Turkey（今）。
 
-## 阿那克西曼德
+## Miletus
 
 - **Anaximander** → cosmogony，arche = apeiron（不定型，没有边界）。
 - 第一次尝试从消极特性中定义本源：不是有边界的，不是有特性的。
 - 这种否定性的本源是僵死的；Anaximander 本人都觉得实在无法用来阐述变化，又引入了**补偿原则**。
 - 补偿原则不是从自然中观察出来的，而是一个有价值规范色彩的先验规则。
 
-## 毕达哥拉斯
+## Pythagoras
 
 - 毕达哥拉斯和数；主要影响是灵魂转世学说，影响了柏拉图。
 - 重视数学：本质上是重视结构和关系。
 
-## 赫拉克利特
+## Heraclitus
 
-arche 是火或者 logos，也可能不讨论本源。
+Arche 是火(ignis)或者 logos，也可能不讨论本源。
 
 1. logos 为核心的哲学方法论反思
 2. 对立统一：是什么性质的统一，什么性质的对立

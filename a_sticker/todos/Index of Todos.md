@@ -39,7 +39,6 @@
 ## Environment & Systems
 
 - [ ] [[Hyprland Todo]]
-- [ ] [[Hyprland(ml4w) Config todo]]
 - [ ] [[开发环境 Todo]]
 - [ ] [[System Todo]]
 

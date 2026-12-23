@@ -8,4 +8,6 @@ aliases:
 
 ## Todos
 
+- [[Philo todo]]
+
 ## Stage reports

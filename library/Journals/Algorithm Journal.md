@@ -8,8 +8,5 @@ aliases:
 
 ## Todos
 
-[[algo_todo]]
-[[Algorithm]]
-
 ## Stage reports
 
