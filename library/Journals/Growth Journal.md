@@ -7,7 +7,7 @@ aliases:
 ## Todos
 
 - [[Project todo]]
-- [[毕业设计]]
+- [[毕业设计 Todo]]
 - [[考研 Todo]]
 - [[英语todo]]
 
