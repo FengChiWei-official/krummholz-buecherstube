@@ -10,3 +10,10 @@
 - [ ] 第十二、十三讲阿奎那 — 记 esse 作为 actus essendi 与"不可定义"如何并存
 - [ ] [[哲学概念判定方法 (Method for Reading Philosophical Concepts)]] + [[存在·绝对·实体·主体 (Four Concept Terms)]] — 用六轴复跑《古代中世纪哲学十五讲》第五讲
 - [ ] 王路 vs 孙周兴 之争 — 亲读宋继杰编《Being 与西方哲学传统》里一篇
+
+---
+## **Related**
+
+- [[Philosophy Journal]] — 长线
+- [[Index of Philosophy]] — 语义树入口
+- [[Index of Todos]] — todo 登记册

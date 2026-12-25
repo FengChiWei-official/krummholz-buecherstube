@@ -23,6 +23,7 @@
 
 [[政治 体系入口]]
 [[Index of Philosophy]]
+[[Index of Geography]]
 
 ## Key Methods
 

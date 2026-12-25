@@ -13,7 +13,8 @@ aliases:
 - [[概念史与谱系学 (Conceptual History & Genealogy)]]
 - [[哲学概念判定方法 (Method for Reading Philosophical Concepts)]]
 - [[存在·绝对·实体·主体 (Four Concept Terms)]]
-- [[Inner Links of 古代中世纪哲学十五讲]]
+- [[Index of Ancient Philosophy]] — 《古代中世纪哲学十五讲》的承载索引（已拆前苏格拉底一簇）
+- [[Inner Links of Presocratic Philosophy]]
 
 ### 马克思主义哲学
 
@@ -28,3 +29,7 @@ aliases:
 
 ---
 ## **Related**
+
+- [[Index of Knowledge]] — 上位。
+- [[Philosophy Journal]] — 长线（Outline 与 Todos）
+- [[Philo todo]] — 短线读书任务

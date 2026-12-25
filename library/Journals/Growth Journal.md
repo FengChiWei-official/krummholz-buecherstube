@@ -40,9 +40,10 @@ aliases:
 - [[System Todo]]
 
 - [[Life todo]]
-- [[Philo todo]]
 - [[Animation Todo]]
 - [[Games Todo]]
+
+- [[Philo todo]]
 
 - [[AI 报告挂载 Todo]]
 - [[Trend Radar]]

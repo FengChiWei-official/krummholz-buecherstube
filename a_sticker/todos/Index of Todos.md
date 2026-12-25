@@ -42,10 +42,13 @@
 - [ ] [[开发环境 Todo]]
 - [ ] [[System Todo]]
 
+## Philosophy
+
+- [ ] [[Philo todo]]
+
 ## Life & Hobbies
 
 - [ ] [[Life todo]]
-- [ ] [[Philo todo]]
 - [ ] [[Animation Todo]]
 - [ ] [[Games Todo]]
 
