@@ -94,7 +94,6 @@ logos是导向“万物归一”。
 ## 宇宙论
 
 待续。
->>>>>>> 523d822 (notes: 补 Heraclitus 流变/对立统一 Inner Links；归档 CIS 194 Haskell 提纲与 Inner Links 卡)
 
 ---
 ## **Related**
