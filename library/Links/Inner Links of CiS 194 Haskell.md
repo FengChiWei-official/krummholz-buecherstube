@@ -4,6 +4,7 @@ aliases:
 
 ## Definition
 
+Loop -> [[Recursive]]
 
 
 ## Perspectives
@@ -15,4 +16,4 @@ aliases:
 ---
 ## **Related**
 
-(链至少一个旧笔记,写一句为什么 — 链接在捕获时发生)
+[[ToC of CiS 194]]: 目录

@@ -1,5 +1,9 @@
 ## Definition
 
+Recursive structure = base case + recursive steps.
+
+recursive steps -> base case.
+
 ---
 ## **Related**
 
