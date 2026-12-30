@@ -22,5 +22,13 @@
 <!-- L0 2026-10-26: 归队登记 (D22) -->
 [[Pattern Matching]]
 
+<!-- CiS 194 Haskell concepts -->
+[[Unfold]]
+[[List Comprehension]]
+[[Point-free]]
+[[Fold]]
+[[Partial Application]]
+[[Higher-Order Function]]
+
 ---
 ## **Related**
